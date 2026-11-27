@@ -1,0 +1,7198 @@
+{
+  "version": "20261108",
+  "families": {
+    "pvc60": {
+      "kind": "window",
+      "sources": [
+        "analyse/219.txt",
+        "analyse/169.txt",
+        "analyse/221.txt",
+        "analyse/220.txt"
+      ],
+      "fields": [
+        {
+          "key": "specPose",
+          "label": "Variante de pose et de dormant",
+          "options": [
+            "Neuf / dormant neuf",
+            "Dépose totale / dormant neuf",
+            "Rénovation / dormant rénovation",
+            "Dépose totale / dormant rénovation"
+          ]
+        },
+        {
+          "key": "specPosition",
+          "label": "Position du dormant",
+          "options": [
+            "A — Applique avec doublage",
+            "E — Applique intérieure avec embrasure",
+            "F — Feuillure intérieure",
+            "T — Tunnel au nu intérieur",
+            "TM — Tunnel milieu du mur",
+            "FE — Feuillure extérieure"
+          ]
+        },
+        {
+          "key": "specProduct",
+          "label": "Produit",
+          "options": [
+            "Fenêtre",
+            "Porte-fenêtre",
+            "Coulissant",
+            "Fixe",
+            "Châssis composé"
+          ]
+        },
+        {
+          "key": "specShape",
+          "label": "Forme",
+          "options": [
+            "Rectangulaire",
+            "Cintrée",
+            "Trapèze",
+            "Autre forme selon croquis"
+          ]
+        },
+        {
+          "key": "specLeaves",
+          "label": "Nombre de vantaux ou parties du produit",
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specConfiguration",
+          "label": "Configuration, partie tiercée et code fabricant",
+          "multiline": true
+        },
+        {
+          "key": "specOpening",
+          "label": "Sens et schéma d’ouverture",
+          "options": [
+            "Gauche tirant — vue intérieure",
+            "Droite tirant — vue intérieure",
+            "Fixe",
+            "Coulissant — schéma à préciser",
+            "Autre sens — schéma à préciser"
+          ]
+        },
+        {
+          "key": "specOpeningDiagram",
+          "label": "Répartition, sens et code du schéma d’ouverture",
+          "when": {
+            "specOpening": [
+              "Coulissant — schéma à préciser",
+              "Autre sens — schéma à préciser"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specPvcColor",
+          "label": "Couleur du profil PVC 60",
+          "options": [
+            "Blanc",
+            "Beige",
+            "Laquage extérieur sur profil blanc",
+            "Laquage extérieur sur profil beige"
+          ]
+        },
+        {
+          "key": "specPvcRAL",
+          "label": "RAL du laquage extérieur (4 chiffres)",
+          "when": {
+            "specPvcColor": [
+              "Laquage extérieur sur profil blanc",
+              "Laquage extérieur sur profil beige"
+            ]
+          }
+        },
+        {
+          "key": "specHeightBasis",
+          "label": "Référentiel de la hauteur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationHeight",
+          "label": "Cote de fabrication validée en hauteur (mm)",
+          "when": {
+            "specHeightBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specWidthBasis",
+          "label": "Référentiel de la largeur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationWidth",
+          "label": "Cote de fabrication validée en largeur (mm)",
+          "when": {
+            "specWidthBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specArchHeight",
+          "label": "Hauteur au sommet du cintre (mm)",
+          "when": {
+            "specShape": [
+              "Cintrée"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specOverlapTop",
+          "label": "Aile de recouvrement haute (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapBottom",
+          "label": "Aile de recouvrement basse (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapLeft",
+          "label": "Aile de recouvrement gauche (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapRight",
+          "label": "Aile de recouvrement droite (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRenoVariant",
+          "label": "Variante rénovation",
+          "options": [
+            "Quatre côtés conservés",
+            "Dépose du seuil / traverse basse"
+          ],
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation"
+            ]
+          }
+        },
+        {
+          "key": "specLining",
+          "label": "Doublage fini / tapées (mm ou Sans)"
+        },
+        {
+          "key": "specFrameFixing",
+          "label": "Fixations usine",
+          "options": [
+            "Pattes de fixation",
+            "Prépercé Ø6 traversant",
+            "Prépercé Ø12 × 6 avec bouchons",
+            "Vérins sur coulissant",
+            "Sans fixations"
+          ]
+        },
+        {
+          "key": "specBracket",
+          "label": "Fixation des pattes",
+          "options": [
+            "Vis pentures 6 × 60 + chevilles nylon Ø8",
+            "Scellement mortier",
+            "Scellement plâtre",
+            "Autre selon instructions de pose"
+          ],
+          "when": {
+            "specFrameFixing": [
+              "Pattes de fixation"
+            ]
+          }
+        },
+        {
+          "key": "specSillType",
+          "label": "Appui / seuil / bavette",
+          "options": [
+            "Appui rapporté",
+            "Seuil aluminium",
+            "Bavette / cornière",
+            "Seuil standard",
+            "Sans"
+          ]
+        },
+        {
+          "key": "specTunnelBox",
+          "label": "Réservation volet roulant",
+          "options": [
+            "Sans",
+            "Coffre tunnel",
+            "Coffre traditionnel"
+          ]
+        },
+        {
+          "key": "specPersienneTapes",
+          "label": "Tapées persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTapesDimension",
+          "label": "Cote entre tapées et référence",
+          "when": {
+            "specPersienneTapes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBottomPanel",
+          "label": "Soubassement",
+          "options": [
+            "Sans",
+            "Avec soubassement"
+          ]
+        },
+        {
+          "key": "specPanelCode",
+          "label": "Code du soubassement selon devis",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          }
+        },
+        {
+          "key": "specPanelHeight",
+          "label": "Hauteur dessus traverse de soubassement (mm)",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specLock",
+          "label": "Serrure",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specLockRef",
+          "label": "Référence serrure / cylindre / clés",
+          "when": {
+            "specLock": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specCompound",
+          "label": "Imposte / allège fixe",
+          "options": [
+            "Sans",
+            "Imposte",
+            "Allège fixe",
+            "Imposte et allège fixe"
+          ]
+        },
+        {
+          "key": "specTransomHeight",
+          "label": "Imposte : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Imposte",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specFixedSillHeight",
+          "label": "Allège fixe : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Allège fixe",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specGlazingWE",
+          "label": "Vitrage : W.E.",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specGlazingAspect",
+          "label": "Aspect du vitrage",
+          "options": [
+            "Clair",
+            "G200",
+            "Autre — référence dans la composition"
+          ]
+        },
+        {
+          "key": "specVentilation",
+          "label": "Ventilation",
+          "options": [
+            "Sans ventilation",
+            "Mortaise seule",
+            "Aéraulique 15 m³/h",
+            "Aéraulique 22 m³/h",
+            "Aéraulique 30 m³/h",
+            "Phonique 38 dBA",
+            "Phonique 42 dBA",
+            "Hygroréglable EHA 30 — 37 dBA",
+            "Débit réglable"
+          ]
+        },
+        {
+          "key": "specVentDetails",
+          "label": "Ventilation : coloris, référence et vantail concerné",
+          "when": {
+            "specVentilation": [
+              "Mortaise seule",
+              "Aéraulique 15 m³/h",
+              "Aéraulique 22 m³/h",
+              "Aéraulique 30 m³/h",
+              "Phonique 38 dBA",
+              "Phonique 42 dBA",
+              "Hygroréglable EHA 30 — 37 dBA",
+              "Débit réglable"
+            ]
+          }
+        },
+        {
+          "key": "specBars",
+          "label": "Petits bois",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specBarsCode",
+          "label": "Code, largeur et coloris des petits bois",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBarsHorizontal",
+          "label": "Petits bois horizontaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specBarsVertical",
+          "label": "Petits bois verticaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRolling",
+          "label": "Volet roulant incorporé",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specRollingBox",
+          "label": "Coffre : code et référence selon devis",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingBlade",
+          "label": "Tablier : lame, référence et coloris",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingOperation",
+          "label": "Manœuvre du volet",
+          "options": [
+            "Sangle",
+            "Tringle oscillante",
+            "Filaire",
+            "Radio SIMU FRS",
+            "Radio SOMFY IO"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingSide",
+          "label": "Côté de manœuvre — vue intérieure",
+          "options": [
+            "Gauche",
+            "Droite"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingPosition",
+          "label": "Position du coffre",
+          "options": [
+            "1 — Derrière linteau",
+            "2 — Feuillure",
+            "3 — Tunnel"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specLambrequin",
+          "label": "Lambrequin",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specStore",
+          "label": "Store",
+          "options": [
+            "Sans",
+            "Store VENITIA",
+            "Store intégré au double vitrage"
+          ]
+        },
+        {
+          "key": "specStoreDetails",
+          "label": "Store : référence, coloris et commande",
+          "when": {
+            "specStore": [
+              "Store VENITIA",
+              "Store intégré au double vitrage"
+            ]
+          }
+        },
+        {
+          "key": "specPersiennes",
+          "label": "Persiennes PVC",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPersienneNarrow",
+          "label": "Lames de 116 mm",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneItalian",
+          "label": "Projection italienne",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneBeige",
+          "label": "Coloris beige 1015",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneLock",
+          "label": "Serrure persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInside",
+          "label": "Habillage intérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimInsideTop",
+          "label": "Habillage intérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideBottom",
+          "label": "Habillage intérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideLeft",
+          "label": "Habillage intérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideRight",
+          "label": "Habillage intérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutside",
+          "label": "Habillage extérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimOutsideTop",
+          "label": "Habillage extérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideBottom",
+          "label": "Habillage extérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideLeft",
+          "label": "Habillage extérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideRight",
+          "label": "Habillage extérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specHardwareSymmetry",
+          "label": "Ferrage symétrique : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareClosure",
+          "label": "Fermeture : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHandle",
+          "label": "Poignée / béquille : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareRestrictor",
+          "label": "Entrebâilleur / renvoi d’angle : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHinges",
+          "label": "Paumelles / fiches : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareCovers",
+          "label": "Caches fiches / caches OB : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareBolts",
+          "label": "Verrous : référence exacte ou Sans"
+        },
+        {
+          "key": "specHandleHeight",
+          "label": "Hauteur de poignée (mm)",
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        },
+        {
+          "key": "specCompensation",
+          "label": "Cales de compensation",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specCompensationThickness",
+          "label": "Épaisseur des cales de compensation (mm)",
+          "number": "positiveInteger",
+          "when": {
+            "specCompensation": [
+              "Avec"
+            ]
+          }
+        }
+      ],
+      "variants": [
+        {
+          "value": "Neuf / dormant neuf",
+          "source": "analyse/219.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Dépose totale / dormant neuf",
+          "source": "analyse/169.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Rénovation / dormant rénovation",
+          "source": "analyse/221.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Passage"
+          ]
+        },
+        {
+          "value": "Dépose totale / dormant rénovation",
+          "source": "analyse/220.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Passage"
+          ]
+        }
+      ]
+    },
+    "pvc70": {
+      "kind": "window",
+      "sources": [
+        "analyse/215.txt",
+        "analyse/175.txt",
+        "analyse/166.txt",
+        "analyse/213.txt",
+        "analyse/215.txt"
+      ],
+      "fields": [
+        {
+          "key": "specPose",
+          "label": "Variante de pose et de dormant",
+          "options": [
+            "Neuf / dormant neuf",
+            "Dépose totale / dormant neuf",
+            "Rénovation / dormant rénovation",
+            "Dépose totale sans doublage / dormant rénovation",
+            "Dépose totale avec doublage / dormant rénovation"
+          ]
+        },
+        {
+          "key": "specPosition",
+          "label": "Position du dormant",
+          "options": [
+            "A — Applique avec doublage",
+            "E — Applique intérieure avec embrasure",
+            "F — Feuillure intérieure",
+            "T — Tunnel au nu intérieur",
+            "TM — Tunnel milieu du mur",
+            "FE — Feuillure extérieure"
+          ]
+        },
+        {
+          "key": "specProduct",
+          "label": "Produit",
+          "options": [
+            "Fenêtre",
+            "Porte-fenêtre",
+            "Coulissant",
+            "Fixe",
+            "Châssis composé"
+          ]
+        },
+        {
+          "key": "specShape",
+          "label": "Forme",
+          "options": [
+            "Rectangulaire",
+            "Cintrée",
+            "Trapèze",
+            "Autre forme selon croquis"
+          ]
+        },
+        {
+          "key": "specLeaves",
+          "label": "Nombre de vantaux ou parties du produit",
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specConfiguration",
+          "label": "Configuration, partie tiercée et code fabricant",
+          "multiline": true
+        },
+        {
+          "key": "specOpening",
+          "label": "Sens et schéma d’ouverture",
+          "options": [
+            "Gauche tirant — vue intérieure",
+            "Droite tirant — vue intérieure",
+            "Fixe",
+            "Coulissant — schéma à préciser",
+            "Autre sens — schéma à préciser"
+          ]
+        },
+        {
+          "key": "specOpeningDiagram",
+          "label": "Répartition, sens et code du schéma d’ouverture",
+          "when": {
+            "specOpening": [
+              "Coulissant — schéma à préciser",
+              "Autre sens — schéma à préciser"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specHeightBasis",
+          "label": "Référentiel de la hauteur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationHeight",
+          "label": "Cote de fabrication validée en hauteur (mm)",
+          "when": {
+            "specHeightBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specWidthBasis",
+          "label": "Référentiel de la largeur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationWidth",
+          "label": "Cote de fabrication validée en largeur (mm)",
+          "when": {
+            "specWidthBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specArchHeight",
+          "label": "Hauteur au sommet du cintre (mm)",
+          "when": {
+            "specShape": [
+              "Cintrée"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specOverlapTop",
+          "label": "Aile de recouvrement haute (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale sans doublage / dormant rénovation",
+              "Dépose totale avec doublage / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapBottom",
+          "label": "Aile de recouvrement basse (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale sans doublage / dormant rénovation",
+              "Dépose totale avec doublage / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapLeft",
+          "label": "Aile de recouvrement gauche (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale sans doublage / dormant rénovation",
+              "Dépose totale avec doublage / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapRight",
+          "label": "Aile de recouvrement droite (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale sans doublage / dormant rénovation",
+              "Dépose totale avec doublage / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRenoVariant",
+          "label": "Variante rénovation",
+          "options": [
+            "Quatre côtés conservés",
+            "Dépose du seuil / traverse basse"
+          ],
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation"
+            ]
+          }
+        },
+        {
+          "key": "specLining",
+          "label": "Doublage fini / tapées (mm ou Sans)"
+        },
+        {
+          "key": "specFrameFixing",
+          "label": "Fixations usine",
+          "options": [
+            "Pattes de fixation",
+            "Prépercé Ø6 traversant",
+            "Prépercé Ø12 × 6 avec bouchons",
+            "Vérins sur coulissant",
+            "Sans fixations"
+          ]
+        },
+        {
+          "key": "specBracket",
+          "label": "Fixation des pattes",
+          "options": [
+            "Vis pentures 6 × 60 + chevilles nylon Ø8",
+            "Scellement mortier",
+            "Scellement plâtre",
+            "Autre selon instructions de pose"
+          ],
+          "when": {
+            "specFrameFixing": [
+              "Pattes de fixation"
+            ]
+          }
+        },
+        {
+          "key": "specSillType",
+          "label": "Appui / seuil / bavette",
+          "options": [
+            "Appui rapporté",
+            "Seuil aluminium",
+            "Bavette / cornière",
+            "Seuil standard",
+            "Sans"
+          ]
+        },
+        {
+          "key": "specTunnelBox",
+          "label": "Réservation volet roulant",
+          "options": [
+            "Sans",
+            "Coffre tunnel",
+            "Coffre traditionnel"
+          ]
+        },
+        {
+          "key": "specPersienneTapes",
+          "label": "Tapées persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTapesDimension",
+          "label": "Cote entre tapées et référence",
+          "when": {
+            "specPersienneTapes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBottomPanel",
+          "label": "Soubassement",
+          "options": [
+            "Sans",
+            "Avec soubassement"
+          ]
+        },
+        {
+          "key": "specPanelCode",
+          "label": "Code du soubassement selon devis",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          }
+        },
+        {
+          "key": "specPanelHeight",
+          "label": "Hauteur dessus traverse de soubassement (mm)",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specLock",
+          "label": "Serrure",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specLockRef",
+          "label": "Référence serrure / cylindre / clés",
+          "when": {
+            "specLock": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specCompound",
+          "label": "Imposte / allège fixe",
+          "options": [
+            "Sans",
+            "Imposte",
+            "Allège fixe",
+            "Imposte et allège fixe"
+          ]
+        },
+        {
+          "key": "specTransomHeight",
+          "label": "Imposte : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Imposte",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specFixedSillHeight",
+          "label": "Allège fixe : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Allège fixe",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specGlazingWE",
+          "label": "Vitrage : W.E.",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specGlazingAspect",
+          "label": "Aspect du vitrage",
+          "options": [
+            "Clair",
+            "G200",
+            "Autre — référence dans la composition"
+          ]
+        },
+        {
+          "key": "specVentilation",
+          "label": "Ventilation",
+          "options": [
+            "Sans ventilation",
+            "Mortaise seule",
+            "Aéraulique 15 m³/h",
+            "Aéraulique 22 m³/h",
+            "Aéraulique 30 m³/h",
+            "Phonique 38 dBA",
+            "Phonique 42 dBA",
+            "Hygroréglable EHA 30 — 37 dBA",
+            "Débit réglable"
+          ]
+        },
+        {
+          "key": "specVentDetails",
+          "label": "Ventilation : coloris, référence et vantail concerné",
+          "when": {
+            "specVentilation": [
+              "Mortaise seule",
+              "Aéraulique 15 m³/h",
+              "Aéraulique 22 m³/h",
+              "Aéraulique 30 m³/h",
+              "Phonique 38 dBA",
+              "Phonique 42 dBA",
+              "Hygroréglable EHA 30 — 37 dBA",
+              "Débit réglable"
+            ]
+          }
+        },
+        {
+          "key": "specBars",
+          "label": "Petits bois",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specBarsCode",
+          "label": "Code, largeur et coloris des petits bois",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBarsHorizontal",
+          "label": "Petits bois horizontaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specBarsVertical",
+          "label": "Petits bois verticaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRolling",
+          "label": "Volet roulant incorporé",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specRollingBox",
+          "label": "Coffre : code et référence selon devis",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingBlade",
+          "label": "Tablier : lame, référence et coloris",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingOperation",
+          "label": "Manœuvre du volet",
+          "options": [
+            "Sangle",
+            "Tringle oscillante",
+            "Filaire",
+            "Radio SIMU FRS",
+            "Radio SOMFY IO"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingSide",
+          "label": "Côté de manœuvre — vue intérieure",
+          "options": [
+            "Gauche",
+            "Droite"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingPosition",
+          "label": "Position du coffre",
+          "options": [
+            "1 — Derrière linteau",
+            "2 — Feuillure",
+            "3 — Tunnel"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specLambrequin",
+          "label": "Lambrequin",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specStore",
+          "label": "Store",
+          "options": [
+            "Sans",
+            "Store VENITIA",
+            "Store intégré au double vitrage"
+          ]
+        },
+        {
+          "key": "specStoreDetails",
+          "label": "Store : référence, coloris et commande",
+          "when": {
+            "specStore": [
+              "Store VENITIA",
+              "Store intégré au double vitrage"
+            ]
+          }
+        },
+        {
+          "key": "specPersiennes",
+          "label": "Persiennes PVC",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPersienneNarrow",
+          "label": "Lames de 116 mm",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneItalian",
+          "label": "Projection italienne",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneBeige",
+          "label": "Coloris beige 1015",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneLock",
+          "label": "Serrure persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInside",
+          "label": "Habillage intérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimInsideTop",
+          "label": "Habillage intérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideBottom",
+          "label": "Habillage intérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideLeft",
+          "label": "Habillage intérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideRight",
+          "label": "Habillage intérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutside",
+          "label": "Habillage extérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimOutsideTop",
+          "label": "Habillage extérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideBottom",
+          "label": "Habillage extérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideLeft",
+          "label": "Habillage extérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideRight",
+          "label": "Habillage extérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specHardwareSymmetry",
+          "label": "Ferrage symétrique : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareClosure",
+          "label": "Fermeture : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHandle",
+          "label": "Poignée / béquille : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareRestrictor",
+          "label": "Entrebâilleur / renvoi d’angle : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHinges",
+          "label": "Paumelles / fiches : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareCovers",
+          "label": "Caches fiches / caches OB : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareBolts",
+          "label": "Verrous : référence exacte ou Sans"
+        },
+        {
+          "key": "specHandleHeight",
+          "label": "Hauteur de poignée (mm)",
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        },
+        {
+          "key": "specCompensation",
+          "label": "Cales de compensation",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specCompensationThickness",
+          "label": "Épaisseur des cales de compensation (mm)",
+          "number": "positiveInteger",
+          "when": {
+            "specCompensation": [
+              "Avec"
+            ]
+          }
+        }
+      ],
+      "variants": [
+        {
+          "value": "Neuf / dormant neuf",
+          "source": "analyse/215.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Dépose totale / dormant neuf",
+          "source": "analyse/175.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Rénovation / dormant rénovation",
+          "source": "analyse/166.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Passage"
+          ]
+        },
+        {
+          "value": "Dépose totale sans doublage / dormant rénovation",
+          "source": "analyse/213.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Passage"
+          ]
+        },
+        {
+          "value": "Dépose totale avec doublage / dormant rénovation",
+          "source": "analyse/215.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        }
+      ]
+    },
+    "rfp": {
+      "kind": "window",
+      "sources": [
+        "analyse/222.txt",
+        "analyse/178.txt",
+        "analyse/224.txt",
+        "analyse/223.txt"
+      ],
+      "fields": [
+        {
+          "key": "specPose",
+          "label": "Variante de pose et de dormant",
+          "options": [
+            "Neuf / dormant neuf",
+            "Dépose totale / dormant neuf",
+            "Rénovation / dormant rénovation",
+            "Dépose totale / dormant rénovation"
+          ]
+        },
+        {
+          "key": "specPosition",
+          "label": "Position du dormant",
+          "options": [
+            "A — Applique avec doublage",
+            "E — Applique intérieure avec embrasure",
+            "F — Feuillure intérieure",
+            "T — Tunnel au nu intérieur",
+            "TM — Tunnel milieu du mur",
+            "FE — Feuillure extérieure"
+          ]
+        },
+        {
+          "key": "specProduct",
+          "label": "Produit",
+          "options": [
+            "Fenêtre",
+            "Porte-fenêtre",
+            "Coulissant",
+            "Fixe",
+            "Châssis composé"
+          ]
+        },
+        {
+          "key": "specShape",
+          "label": "Forme",
+          "options": [
+            "Rectangulaire",
+            "Cintrée",
+            "Trapèze",
+            "Autre forme selon croquis"
+          ]
+        },
+        {
+          "key": "specLeaves",
+          "label": "Nombre de vantaux ou parties du produit",
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specConfiguration",
+          "label": "Configuration, partie tiercée et code fabricant",
+          "multiline": true
+        },
+        {
+          "key": "specOpening",
+          "label": "Sens et schéma d’ouverture",
+          "options": [
+            "Gauche tirant — vue intérieure",
+            "Droite tirant — vue intérieure",
+            "Fixe",
+            "Coulissant — schéma à préciser",
+            "Autre sens — schéma à préciser"
+          ]
+        },
+        {
+          "key": "specOpeningDiagram",
+          "label": "Répartition, sens et code du schéma d’ouverture",
+          "when": {
+            "specOpening": [
+              "Coulissant — schéma à préciser",
+              "Autre sens — schéma à préciser"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specHeightBasis",
+          "label": "Référentiel de la hauteur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationHeight",
+          "label": "Cote de fabrication validée en hauteur (mm)",
+          "when": {
+            "specHeightBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specWidthBasis",
+          "label": "Référentiel de la largeur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationWidth",
+          "label": "Cote de fabrication validée en largeur (mm)",
+          "when": {
+            "specWidthBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specArchHeight",
+          "label": "Hauteur au sommet du cintre (mm)",
+          "when": {
+            "specShape": [
+              "Cintrée"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specOverlapTop",
+          "label": "Aile de recouvrement haute (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapBottom",
+          "label": "Aile de recouvrement basse (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapLeft",
+          "label": "Aile de recouvrement gauche (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapRight",
+          "label": "Aile de recouvrement droite (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRenoVariant",
+          "label": "Variante rénovation",
+          "options": [
+            "Quatre côtés conservés",
+            "Dépose du seuil / traverse basse"
+          ],
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation"
+            ]
+          }
+        },
+        {
+          "key": "specLining",
+          "label": "Doublage fini / tapées (mm ou Sans)"
+        },
+        {
+          "key": "specFrameFixing",
+          "label": "Fixations usine",
+          "options": [
+            "Pattes de fixation",
+            "Prépercé Ø6 traversant",
+            "Prépercé Ø12 × 6 avec bouchons",
+            "Vérins sur coulissant",
+            "Sans fixations"
+          ]
+        },
+        {
+          "key": "specBracket",
+          "label": "Fixation des pattes",
+          "options": [
+            "Vis pentures 6 × 60 + chevilles nylon Ø8",
+            "Scellement mortier",
+            "Scellement plâtre",
+            "Autre selon instructions de pose"
+          ],
+          "when": {
+            "specFrameFixing": [
+              "Pattes de fixation"
+            ]
+          }
+        },
+        {
+          "key": "specSillType",
+          "label": "Appui / seuil / bavette",
+          "options": [
+            "Appui rapporté",
+            "Seuil aluminium",
+            "Bavette / cornière",
+            "Seuil standard",
+            "Sans"
+          ]
+        },
+        {
+          "key": "specTunnelBox",
+          "label": "Réservation volet roulant",
+          "options": [
+            "Sans",
+            "Coffre tunnel",
+            "Coffre traditionnel"
+          ]
+        },
+        {
+          "key": "specPersienneTapes",
+          "label": "Tapées persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTapesDimension",
+          "label": "Cote entre tapées et référence",
+          "when": {
+            "specPersienneTapes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBottomPanel",
+          "label": "Soubassement",
+          "options": [
+            "Sans",
+            "Avec soubassement"
+          ]
+        },
+        {
+          "key": "specPanelCode",
+          "label": "Code du soubassement selon devis",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          }
+        },
+        {
+          "key": "specPanelHeight",
+          "label": "Hauteur dessus traverse de soubassement (mm)",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specLock",
+          "label": "Serrure",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specLockRef",
+          "label": "Référence serrure / cylindre / clés",
+          "when": {
+            "specLock": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specCompound",
+          "label": "Imposte / allège fixe",
+          "options": [
+            "Sans",
+            "Imposte",
+            "Allège fixe",
+            "Imposte et allège fixe"
+          ]
+        },
+        {
+          "key": "specTransomHeight",
+          "label": "Imposte : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Imposte",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specFixedSillHeight",
+          "label": "Allège fixe : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Allège fixe",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specGlazingWE",
+          "label": "Vitrage : W.E.",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specGlazingAspect",
+          "label": "Aspect du vitrage",
+          "options": [
+            "Clair",
+            "G200",
+            "Autre — référence dans la composition"
+          ]
+        },
+        {
+          "key": "specVentilation",
+          "label": "Ventilation",
+          "options": [
+            "Sans ventilation",
+            "Mortaise seule",
+            "Aéraulique 15 m³/h",
+            "Aéraulique 22 m³/h",
+            "Aéraulique 30 m³/h",
+            "Phonique 38 dBA",
+            "Phonique 42 dBA",
+            "Hygroréglable EHA 30 — 37 dBA",
+            "Débit réglable"
+          ]
+        },
+        {
+          "key": "specVentDetails",
+          "label": "Ventilation : coloris, référence et vantail concerné",
+          "when": {
+            "specVentilation": [
+              "Mortaise seule",
+              "Aéraulique 15 m³/h",
+              "Aéraulique 22 m³/h",
+              "Aéraulique 30 m³/h",
+              "Phonique 38 dBA",
+              "Phonique 42 dBA",
+              "Hygroréglable EHA 30 — 37 dBA",
+              "Débit réglable"
+            ]
+          }
+        },
+        {
+          "key": "specBars",
+          "label": "Petits bois",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specBarsCode",
+          "label": "Code, largeur et coloris des petits bois",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBarsHorizontal",
+          "label": "Petits bois horizontaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specBarsVertical",
+          "label": "Petits bois verticaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRolling",
+          "label": "Volet roulant incorporé",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specRollingBox",
+          "label": "Coffre : code et référence selon devis",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingBlade",
+          "label": "Tablier : lame, référence et coloris",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingOperation",
+          "label": "Manœuvre du volet",
+          "options": [
+            "Sangle",
+            "Tringle oscillante",
+            "Filaire",
+            "Radio SIMU FRS",
+            "Radio SOMFY IO"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingSide",
+          "label": "Côté de manœuvre — vue intérieure",
+          "options": [
+            "Gauche",
+            "Droite"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingPosition",
+          "label": "Position du coffre",
+          "options": [
+            "1 — Derrière linteau",
+            "2 — Feuillure",
+            "3 — Tunnel"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specLambrequin",
+          "label": "Lambrequin",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specStore",
+          "label": "Store",
+          "options": [
+            "Sans",
+            "Store VENITIA",
+            "Store intégré au double vitrage"
+          ]
+        },
+        {
+          "key": "specStoreDetails",
+          "label": "Store : référence, coloris et commande",
+          "when": {
+            "specStore": [
+              "Store VENITIA",
+              "Store intégré au double vitrage"
+            ]
+          }
+        },
+        {
+          "key": "specPersiennes",
+          "label": "Persiennes PVC",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPersienneNarrow",
+          "label": "Lames de 116 mm",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneItalian",
+          "label": "Projection italienne",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneBeige",
+          "label": "Coloris beige 1015",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneLock",
+          "label": "Serrure persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInside",
+          "label": "Habillage intérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimInsideTop",
+          "label": "Habillage intérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideBottom",
+          "label": "Habillage intérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideLeft",
+          "label": "Habillage intérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideRight",
+          "label": "Habillage intérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutside",
+          "label": "Habillage extérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimOutsideTop",
+          "label": "Habillage extérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideBottom",
+          "label": "Habillage extérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideLeft",
+          "label": "Habillage extérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideRight",
+          "label": "Habillage extérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specHardwareSymmetry",
+          "label": "Ferrage symétrique : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareClosure",
+          "label": "Fermeture : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHandle",
+          "label": "Poignée / béquille : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareRestrictor",
+          "label": "Entrebâilleur / renvoi d’angle : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHinges",
+          "label": "Paumelles / fiches : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareCovers",
+          "label": "Caches fiches / caches OB : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareBolts",
+          "label": "Verrous : référence exacte ou Sans"
+        },
+        {
+          "key": "specHandleHeight",
+          "label": "Hauteur de poignée (mm)",
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        },
+        {
+          "key": "specCompensation",
+          "label": "Cales de compensation",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specCompensationThickness",
+          "label": "Épaisseur des cales de compensation (mm)",
+          "number": "positiveInteger",
+          "when": {
+            "specCompensation": [
+              "Avec"
+            ]
+          }
+        }
+      ],
+      "variants": [
+        {
+          "value": "Neuf / dormant neuf",
+          "source": "analyse/222.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Dépose totale / dormant neuf",
+          "source": "analyse/178.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Rénovation / dormant rénovation",
+          "source": "analyse/224.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Passage"
+          ]
+        },
+        {
+          "value": "Dépose totale / dormant rénovation",
+          "source": "analyse/223.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        }
+      ]
+    },
+    "alu-emotion": {
+      "kind": "window",
+      "sources": [
+        "analyse/167.txt",
+        "analyse/197.txt",
+        "analyse/203.txt",
+        "analyse/168.txt"
+      ],
+      "fields": [
+        {
+          "key": "specPose",
+          "label": "Variante de pose et de dormant",
+          "options": [
+            "Neuf / dormant neuf",
+            "Dépose totale / dormant neuf",
+            "Rénovation / dormant rénovation",
+            "Dépose totale / dormant rénovation"
+          ]
+        },
+        {
+          "key": "specPosition",
+          "label": "Position du dormant",
+          "options": [
+            "A — Applique avec doublage",
+            "E — Applique intérieure avec embrasure",
+            "F — Feuillure intérieure",
+            "T — Tunnel au nu intérieur",
+            "TM — Tunnel milieu du mur",
+            "FE — Feuillure extérieure"
+          ]
+        },
+        {
+          "key": "specProduct",
+          "label": "Produit",
+          "options": [
+            "Fenêtre",
+            "Porte-fenêtre",
+            "Coulissant",
+            "Fixe",
+            "Châssis composé"
+          ]
+        },
+        {
+          "key": "specShape",
+          "label": "Forme",
+          "options": [
+            "Rectangulaire",
+            "Cintrée",
+            "Trapèze",
+            "Autre forme selon croquis"
+          ]
+        },
+        {
+          "key": "specLeaves",
+          "label": "Nombre de vantaux ou parties du produit",
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specConfiguration",
+          "label": "Configuration, partie tiercée et code fabricant",
+          "multiline": true
+        },
+        {
+          "key": "specOpening",
+          "label": "Sens et schéma d’ouverture",
+          "options": [
+            "Gauche tirant — vue intérieure",
+            "Droite tirant — vue intérieure",
+            "Fixe",
+            "Coulissant — schéma à préciser"
+          ]
+        },
+        {
+          "key": "specOpeningDiagram",
+          "label": "Répartition, sens et code du schéma d’ouverture",
+          "when": {
+            "specOpening": [
+              "Coulissant — schéma à préciser",
+              "Autre sens — schéma à préciser"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specHeightBasis",
+          "label": "Référentiel de la hauteur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationHeight",
+          "label": "Cote de fabrication validée en hauteur (mm)",
+          "when": {
+            "specHeightBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specWidthBasis",
+          "label": "Référentiel de la largeur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationWidth",
+          "label": "Cote de fabrication validée en largeur (mm)",
+          "when": {
+            "specWidthBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specArchHeight",
+          "label": "Hauteur au sommet du cintre (mm)",
+          "when": {
+            "specShape": [
+              "Cintrée"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specOverlapTop",
+          "label": "Aile de recouvrement haute (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapBottom",
+          "label": "Aile de recouvrement basse (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapLeft",
+          "label": "Aile de recouvrement gauche (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapRight",
+          "label": "Aile de recouvrement droite (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRenoVariant",
+          "label": "Variante rénovation",
+          "options": [
+            "Quatre côtés conservés",
+            "Dépose du seuil / traverse basse"
+          ],
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation"
+            ]
+          }
+        },
+        {
+          "key": "specLining",
+          "label": "Doublage fini / tapées (mm ou Sans)"
+        },
+        {
+          "key": "specFrameFixing",
+          "label": "Fixations usine",
+          "options": [
+            "Pattes de fixation",
+            "Prépercé Ø6 traversant",
+            "Prépercé Ø12 × 6 avec bouchons",
+            "Vérins sur coulissant",
+            "Sans fixations"
+          ]
+        },
+        {
+          "key": "specBracket",
+          "label": "Fixation des pattes",
+          "options": [
+            "Vis pentures 6 × 60 + chevilles nylon Ø8",
+            "Scellement mortier",
+            "Scellement plâtre",
+            "Autre selon instructions de pose"
+          ],
+          "when": {
+            "specFrameFixing": [
+              "Pattes de fixation"
+            ]
+          }
+        },
+        {
+          "key": "specSillType",
+          "label": "Appui / seuil / bavette",
+          "options": [
+            "Appui rapporté",
+            "Seuil aluminium",
+            "Bavette / cornière",
+            "Seuil standard",
+            "Sans"
+          ]
+        },
+        {
+          "key": "specTunnelBox",
+          "label": "Réservation volet roulant",
+          "options": [
+            "Sans",
+            "Coffre tunnel",
+            "Coffre traditionnel"
+          ]
+        },
+        {
+          "key": "specPersienneTapes",
+          "label": "Tapées persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTapesDimension",
+          "label": "Cote entre tapées et référence",
+          "when": {
+            "specPersienneTapes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBottomPanel",
+          "label": "Soubassement",
+          "options": [
+            "Sans",
+            "Avec soubassement"
+          ]
+        },
+        {
+          "key": "specPanelCode",
+          "label": "Code du soubassement selon devis",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          }
+        },
+        {
+          "key": "specPanelHeight",
+          "label": "Hauteur dessus traverse de soubassement (mm)",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specLock",
+          "label": "Serrure",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specLockRef",
+          "label": "Référence serrure / cylindre / clés",
+          "when": {
+            "specLock": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specCompound",
+          "label": "Imposte / allège fixe",
+          "options": [
+            "Sans",
+            "Imposte",
+            "Allège fixe",
+            "Imposte et allège fixe"
+          ]
+        },
+        {
+          "key": "specTransomHeight",
+          "label": "Imposte : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Imposte",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specFixedSillHeight",
+          "label": "Allège fixe : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Allège fixe",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specGlazingWE",
+          "label": "Vitrage : W.E.",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specGlazingAspect",
+          "label": "Aspect du vitrage",
+          "options": [
+            "Clair",
+            "G200",
+            "Autre — référence dans la composition"
+          ]
+        },
+        {
+          "key": "specVentilation",
+          "label": "Ventilation",
+          "options": [
+            "Sans ventilation",
+            "Mortaise seule",
+            "Aéraulique 15 m³/h",
+            "Aéraulique 22 m³/h",
+            "Aéraulique 30 m³/h",
+            "Phonique 38 dBA",
+            "Phonique 42 dBA",
+            "Hygroréglable EHA 30 — 37 dBA",
+            "Débit réglable"
+          ]
+        },
+        {
+          "key": "specVentDetails",
+          "label": "Ventilation : coloris, référence et vantail concerné",
+          "when": {
+            "specVentilation": [
+              "Mortaise seule",
+              "Aéraulique 15 m³/h",
+              "Aéraulique 22 m³/h",
+              "Aéraulique 30 m³/h",
+              "Phonique 38 dBA",
+              "Phonique 42 dBA",
+              "Hygroréglable EHA 30 — 37 dBA",
+              "Débit réglable"
+            ]
+          }
+        },
+        {
+          "key": "specBars",
+          "label": "Petits bois",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specBarsCode",
+          "label": "Code, largeur et coloris des petits bois",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBarsHorizontal",
+          "label": "Petits bois horizontaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specBarsVertical",
+          "label": "Petits bois verticaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRolling",
+          "label": "Volet roulant incorporé",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specRollingBox",
+          "label": "Coffre : code et référence selon devis",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingBlade",
+          "label": "Tablier : lame, référence et coloris",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingOperation",
+          "label": "Manœuvre du volet",
+          "options": [
+            "Sangle",
+            "Tringle oscillante",
+            "Filaire",
+            "Radio SIMU FRS",
+            "Radio SOMFY IO"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingSide",
+          "label": "Côté de manœuvre — vue intérieure",
+          "options": [
+            "Gauche",
+            "Droite"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingPosition",
+          "label": "Position du coffre",
+          "options": [
+            "1 — Derrière linteau",
+            "2 — Feuillure",
+            "3 — Tunnel"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specLambrequin",
+          "label": "Lambrequin",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specStore",
+          "label": "Store",
+          "options": [
+            "Sans",
+            "Store VENITIA",
+            "Store intégré au double vitrage"
+          ]
+        },
+        {
+          "key": "specStoreDetails",
+          "label": "Store : référence, coloris et commande",
+          "when": {
+            "specStore": [
+              "Store VENITIA",
+              "Store intégré au double vitrage"
+            ]
+          }
+        },
+        {
+          "key": "specPersiennes",
+          "label": "Persiennes PVC",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPersienneNarrow",
+          "label": "Lames de 116 mm",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneItalian",
+          "label": "Projection italienne",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneBeige",
+          "label": "Coloris beige 1015",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneLock",
+          "label": "Serrure persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInside",
+          "label": "Habillage intérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimInsideTop",
+          "label": "Habillage intérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideBottom",
+          "label": "Habillage intérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideLeft",
+          "label": "Habillage intérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideRight",
+          "label": "Habillage intérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutside",
+          "label": "Habillage extérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimOutsideTop",
+          "label": "Habillage extérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideBottom",
+          "label": "Habillage extérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideLeft",
+          "label": "Habillage extérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideRight",
+          "label": "Habillage extérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specHardwareSymmetry",
+          "label": "Ferrage symétrique : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareClosure",
+          "label": "Fermeture : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHandle",
+          "label": "Poignée / béquille : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareRestrictor",
+          "label": "Entrebâilleur / renvoi d’angle : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHinges",
+          "label": "Paumelles / fiches : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareCovers",
+          "label": "Caches fiches / caches OB : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareBolts",
+          "label": "Verrous : référence exacte ou Sans"
+        },
+        {
+          "key": "specHandleHeight",
+          "label": "Hauteur de poignée (mm)",
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        },
+        {
+          "key": "specCompensation",
+          "label": "Cales de compensation",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specCompensationThickness",
+          "label": "Épaisseur des cales de compensation (mm)",
+          "number": "positiveInteger",
+          "when": {
+            "specCompensation": [
+              "Avec"
+            ]
+          }
+        }
+      ],
+      "variants": [
+        {
+          "value": "Neuf / dormant neuf",
+          "source": "analyse/167.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Dépose totale / dormant neuf",
+          "source": "analyse/197.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Rénovation / dormant rénovation",
+          "source": "analyse/203.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Passage"
+          ]
+        },
+        {
+          "value": "Dépose totale / dormant rénovation",
+          "source": "analyse/168.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Passage"
+          ]
+        }
+      ]
+    },
+    "alu-authentique": {
+      "kind": "window",
+      "sources": [
+        "analyse/081.txt",
+        "analyse/193.txt",
+        "analyse/082.txt",
+        "analyse/195.txt"
+      ],
+      "fields": [
+        {
+          "key": "specPose",
+          "label": "Variante de pose et de dormant",
+          "options": [
+            "Neuf / dormant neuf",
+            "Dépose totale / dormant neuf",
+            "Rénovation / dormant rénovation",
+            "Dépose totale / dormant rénovation"
+          ]
+        },
+        {
+          "key": "specPosition",
+          "label": "Position du dormant",
+          "options": [
+            "A — Applique avec doublage",
+            "E — Applique intérieure avec embrasure",
+            "F — Feuillure intérieure",
+            "T — Tunnel au nu intérieur",
+            "TM — Tunnel milieu du mur",
+            "FE — Feuillure extérieure"
+          ]
+        },
+        {
+          "key": "specProduct",
+          "label": "Produit",
+          "options": [
+            "Fenêtre",
+            "Porte-fenêtre",
+            "Coulissant",
+            "Fixe",
+            "Châssis composé"
+          ]
+        },
+        {
+          "key": "specShape",
+          "label": "Forme",
+          "options": [
+            "Rectangulaire",
+            "Cintrée",
+            "Trapèze",
+            "Autre forme selon croquis"
+          ]
+        },
+        {
+          "key": "specLeaves",
+          "label": "Nombre de vantaux ou parties du produit",
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specConfiguration",
+          "label": "Configuration, partie tiercée et code fabricant",
+          "multiline": true
+        },
+        {
+          "key": "specOpening",
+          "label": "Sens et schéma d’ouverture",
+          "options": [
+            "Gauche tirant — vue intérieure",
+            "Droite tirant — vue intérieure",
+            "Fixe",
+            "Coulissant — schéma à préciser"
+          ]
+        },
+        {
+          "key": "specOpeningDiagram",
+          "label": "Répartition, sens et code du schéma d’ouverture",
+          "when": {
+            "specOpening": [
+              "Coulissant — schéma à préciser",
+              "Autre sens — schéma à préciser"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specHeightBasis",
+          "label": "Référentiel de la hauteur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationHeight",
+          "label": "Cote de fabrication validée en hauteur (mm)",
+          "when": {
+            "specHeightBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specWidthBasis",
+          "label": "Référentiel de la largeur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationWidth",
+          "label": "Cote de fabrication validée en largeur (mm)",
+          "when": {
+            "specWidthBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specArchHeight",
+          "label": "Hauteur au sommet du cintre (mm)",
+          "when": {
+            "specShape": [
+              "Cintrée"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specOverlapTop",
+          "label": "Aile de recouvrement haute (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapBottom",
+          "label": "Aile de recouvrement basse (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapLeft",
+          "label": "Aile de recouvrement gauche (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapRight",
+          "label": "Aile de recouvrement droite (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation",
+              "Dépose totale / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRenoVariant",
+          "label": "Variante rénovation",
+          "options": [
+            "Quatre côtés conservés",
+            "Dépose du seuil / traverse basse"
+          ],
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation"
+            ]
+          }
+        },
+        {
+          "key": "specLining",
+          "label": "Doublage fini / tapées (mm ou Sans)"
+        },
+        {
+          "key": "specFrameFixing",
+          "label": "Fixations usine",
+          "options": [
+            "Pattes de fixation",
+            "Prépercé Ø6 traversant",
+            "Prépercé Ø12 × 6 avec bouchons",
+            "Vérins sur coulissant",
+            "Sans fixations"
+          ]
+        },
+        {
+          "key": "specBracket",
+          "label": "Fixation des pattes",
+          "options": [
+            "Vis pentures 6 × 60 + chevilles nylon Ø8",
+            "Scellement mortier",
+            "Scellement plâtre",
+            "Autre selon instructions de pose"
+          ],
+          "when": {
+            "specFrameFixing": [
+              "Pattes de fixation"
+            ]
+          }
+        },
+        {
+          "key": "specSillType",
+          "label": "Appui / seuil / bavette",
+          "options": [
+            "Appui rapporté",
+            "Seuil aluminium",
+            "Bavette / cornière",
+            "Seuil standard",
+            "Sans"
+          ]
+        },
+        {
+          "key": "specTunnelBox",
+          "label": "Réservation volet roulant",
+          "options": [
+            "Sans",
+            "Coffre tunnel",
+            "Coffre traditionnel"
+          ]
+        },
+        {
+          "key": "specPersienneTapes",
+          "label": "Tapées persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTapesDimension",
+          "label": "Cote entre tapées et référence",
+          "when": {
+            "specPersienneTapes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBottomPanel",
+          "label": "Soubassement",
+          "options": [
+            "Sans",
+            "Avec soubassement"
+          ]
+        },
+        {
+          "key": "specPanelCode",
+          "label": "Code du soubassement selon devis",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          }
+        },
+        {
+          "key": "specPanelHeight",
+          "label": "Hauteur dessus traverse de soubassement (mm)",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specLock",
+          "label": "Serrure",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specLockRef",
+          "label": "Référence serrure / cylindre / clés",
+          "when": {
+            "specLock": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specCompound",
+          "label": "Imposte / allège fixe",
+          "options": [
+            "Sans",
+            "Imposte",
+            "Allège fixe",
+            "Imposte et allège fixe"
+          ]
+        },
+        {
+          "key": "specTransomHeight",
+          "label": "Imposte : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Imposte",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specFixedSillHeight",
+          "label": "Allège fixe : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Allège fixe",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specGlazingWE",
+          "label": "Vitrage : W.E.",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specGlazingAspect",
+          "label": "Aspect du vitrage",
+          "options": [
+            "Clair",
+            "G200",
+            "Autre — référence dans la composition"
+          ]
+        },
+        {
+          "key": "specVentilation",
+          "label": "Ventilation",
+          "options": [
+            "Sans ventilation",
+            "Mortaise seule",
+            "Aéraulique 15 m³/h",
+            "Aéraulique 22 m³/h",
+            "Aéraulique 30 m³/h",
+            "Phonique 38 dBA",
+            "Phonique 42 dBA",
+            "Hygroréglable EHA 30 — 37 dBA",
+            "Débit réglable"
+          ]
+        },
+        {
+          "key": "specVentDetails",
+          "label": "Ventilation : coloris, référence et vantail concerné",
+          "when": {
+            "specVentilation": [
+              "Mortaise seule",
+              "Aéraulique 15 m³/h",
+              "Aéraulique 22 m³/h",
+              "Aéraulique 30 m³/h",
+              "Phonique 38 dBA",
+              "Phonique 42 dBA",
+              "Hygroréglable EHA 30 — 37 dBA",
+              "Débit réglable"
+            ]
+          }
+        },
+        {
+          "key": "specBars",
+          "label": "Petits bois",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specBarsCode",
+          "label": "Code, largeur et coloris des petits bois",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBarsHorizontal",
+          "label": "Petits bois horizontaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specBarsVertical",
+          "label": "Petits bois verticaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRolling",
+          "label": "Volet roulant incorporé",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specRollingBox",
+          "label": "Coffre : code et référence selon devis",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingBlade",
+          "label": "Tablier : lame, référence et coloris",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingOperation",
+          "label": "Manœuvre du volet",
+          "options": [
+            "Sangle",
+            "Tringle oscillante",
+            "Filaire",
+            "Radio SIMU FRS",
+            "Radio SOMFY IO"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingSide",
+          "label": "Côté de manœuvre — vue intérieure",
+          "options": [
+            "Gauche",
+            "Droite"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingPosition",
+          "label": "Position du coffre",
+          "options": [
+            "1 — Derrière linteau",
+            "2 — Feuillure",
+            "3 — Tunnel"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specLambrequin",
+          "label": "Lambrequin",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specStore",
+          "label": "Store",
+          "options": [
+            "Sans",
+            "Store VENITIA",
+            "Store intégré au double vitrage"
+          ]
+        },
+        {
+          "key": "specStoreDetails",
+          "label": "Store : référence, coloris et commande",
+          "when": {
+            "specStore": [
+              "Store VENITIA",
+              "Store intégré au double vitrage"
+            ]
+          }
+        },
+        {
+          "key": "specPersiennes",
+          "label": "Persiennes PVC",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPersienneNarrow",
+          "label": "Lames de 116 mm",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneItalian",
+          "label": "Projection italienne",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneBeige",
+          "label": "Coloris beige 1015",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneLock",
+          "label": "Serrure persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInside",
+          "label": "Habillage intérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimInsideTop",
+          "label": "Habillage intérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideBottom",
+          "label": "Habillage intérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideLeft",
+          "label": "Habillage intérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideRight",
+          "label": "Habillage intérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutside",
+          "label": "Habillage extérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimOutsideTop",
+          "label": "Habillage extérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideBottom",
+          "label": "Habillage extérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideLeft",
+          "label": "Habillage extérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideRight",
+          "label": "Habillage extérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specHardwareSymmetry",
+          "label": "Ferrage symétrique : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareClosure",
+          "label": "Fermeture : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHandle",
+          "label": "Poignée / béquille : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareRestrictor",
+          "label": "Entrebâilleur / renvoi d’angle : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHinges",
+          "label": "Paumelles / fiches : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareCovers",
+          "label": "Caches fiches / caches OB : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareBolts",
+          "label": "Verrous : référence exacte ou Sans"
+        },
+        {
+          "key": "specHandleHeight",
+          "label": "Hauteur de poignée (mm)",
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        },
+        {
+          "key": "specCompensation",
+          "label": "Cales de compensation",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specCompensationThickness",
+          "label": "Épaisseur des cales de compensation (mm)",
+          "number": "positiveInteger",
+          "when": {
+            "specCompensation": [
+              "Avec"
+            ]
+          }
+        }
+      ],
+      "variants": [
+        {
+          "value": "Neuf / dormant neuf",
+          "source": "analyse/081.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Dépose totale / dormant neuf",
+          "source": "analyse/193.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Rénovation / dormant rénovation",
+          "source": "analyse/082.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Passage"
+          ]
+        },
+        {
+          "value": "Dépose totale / dormant rénovation",
+          "source": "analyse/195.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Passage"
+          ]
+        }
+      ]
+    },
+    "mixte": {
+      "kind": "window",
+      "sources": [
+        "analyse/207.txt",
+        "analyse/208.txt"
+      ],
+      "fields": [
+        {
+          "key": "specPose",
+          "label": "Variante de pose et de dormant",
+          "options": [
+            "Neuf / dormant neuf",
+            "Rénovation / dormant rénovation"
+          ]
+        },
+        {
+          "key": "specPosition",
+          "label": "Position du dormant",
+          "options": [
+            "A — Applique avec doublage",
+            "E — Applique intérieure avec embrasure",
+            "F — Feuillure intérieure",
+            "T — Tunnel au nu intérieur",
+            "TM — Tunnel milieu du mur",
+            "FE — Feuillure extérieure"
+          ]
+        },
+        {
+          "key": "specProduct",
+          "label": "Produit",
+          "options": [
+            "Fenêtre",
+            "Porte-fenêtre",
+            "Coulissant",
+            "Fixe",
+            "Châssis composé"
+          ]
+        },
+        {
+          "key": "specShape",
+          "label": "Forme",
+          "options": [
+            "Rectangulaire",
+            "Cintrée",
+            "Trapèze",
+            "Autre forme selon croquis"
+          ]
+        },
+        {
+          "key": "specLeaves",
+          "label": "Nombre de vantaux ou parties du produit",
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specConfiguration",
+          "label": "Configuration, partie tiercée et code fabricant",
+          "multiline": true
+        },
+        {
+          "key": "specOpening",
+          "label": "Sens et schéma d’ouverture",
+          "options": [
+            "Gauche tirant — vue intérieure",
+            "Droite tirant — vue intérieure",
+            "Fixe",
+            "Coulissant — schéma à préciser",
+            "Autre sens — schéma à préciser"
+          ]
+        },
+        {
+          "key": "specOpeningDiagram",
+          "label": "Répartition, sens et code du schéma d’ouverture",
+          "when": {
+            "specOpening": [
+              "Coulissant — schéma à préciser",
+              "Autre sens — schéma à préciser"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "range",
+          "label": "Gamme bois / aluminium",
+          "options": [
+            "MORGANE",
+            "SOIZIC",
+            "NOLWEN",
+            "GAEL"
+          ]
+        },
+        {
+          "key": "specHeightBasis",
+          "label": "Référentiel de la hauteur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationHeight",
+          "label": "Cote de fabrication validée en hauteur (mm)",
+          "when": {
+            "specHeightBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specWidthBasis",
+          "label": "Référentiel de la largeur",
+          "options": [
+            "Fabrication",
+            "Tableau",
+            "Passage"
+          ]
+        },
+        {
+          "key": "specFabricationWidth",
+          "label": "Cote de fabrication validée en largeur (mm)",
+          "when": {
+            "specWidthBasis": [
+              "Tableau",
+              "Passage"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specArchHeight",
+          "label": "Hauteur au sommet du cintre (mm)",
+          "when": {
+            "specShape": [
+              "Cintrée"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specOverlapTop",
+          "label": "Aile de recouvrement haute (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapBottom",
+          "label": "Aile de recouvrement basse (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapLeft",
+          "label": "Aile de recouvrement gauche (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specOverlapRight",
+          "label": "Aile de recouvrement droite (mm)",
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRenoVariant",
+          "label": "Variante rénovation",
+          "options": [
+            "Quatre côtés conservés",
+            "Dépose du seuil / traverse basse"
+          ],
+          "when": {
+            "specPose": [
+              "Rénovation / dormant rénovation"
+            ]
+          }
+        },
+        {
+          "key": "specLining",
+          "label": "Doublage fini / tapées (mm ou Sans)"
+        },
+        {
+          "key": "specFrameFixing",
+          "label": "Fixations usine",
+          "options": [
+            "Pattes de fixation",
+            "Prépercé Ø6 traversant",
+            "Prépercé Ø12 × 6 avec bouchons",
+            "Vérins sur coulissant",
+            "Sans fixations"
+          ]
+        },
+        {
+          "key": "specBracket",
+          "label": "Fixation des pattes",
+          "options": [
+            "Vis pentures 6 × 60 + chevilles nylon Ø8",
+            "Scellement mortier",
+            "Scellement plâtre",
+            "Autre selon instructions de pose"
+          ],
+          "when": {
+            "specFrameFixing": [
+              "Pattes de fixation"
+            ]
+          }
+        },
+        {
+          "key": "specSillType",
+          "label": "Appui / seuil / bavette",
+          "options": [
+            "Appui rapporté",
+            "Seuil aluminium",
+            "Bavette / cornière",
+            "Seuil standard",
+            "Sans"
+          ]
+        },
+        {
+          "key": "specTunnelBox",
+          "label": "Réservation volet roulant",
+          "options": [
+            "Sans",
+            "Coffre tunnel",
+            "Coffre traditionnel"
+          ]
+        },
+        {
+          "key": "specPersienneTapes",
+          "label": "Tapées persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTapesDimension",
+          "label": "Cote entre tapées et référence",
+          "when": {
+            "specPersienneTapes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBottomPanel",
+          "label": "Soubassement",
+          "options": [
+            "Sans",
+            "Avec soubassement"
+          ]
+        },
+        {
+          "key": "specPanelCode",
+          "label": "Code du soubassement selon devis",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          }
+        },
+        {
+          "key": "specPanelHeight",
+          "label": "Hauteur dessus traverse de soubassement (mm)",
+          "when": {
+            "specBottomPanel": [
+              "Avec soubassement"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specLock",
+          "label": "Serrure",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specLockRef",
+          "label": "Référence serrure / cylindre / clés",
+          "when": {
+            "specLock": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specCompound",
+          "label": "Imposte / allège fixe",
+          "options": [
+            "Sans",
+            "Imposte",
+            "Allège fixe",
+            "Imposte et allège fixe"
+          ]
+        },
+        {
+          "key": "specTransomHeight",
+          "label": "Imposte : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Imposte",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specFixedSillHeight",
+          "label": "Allège fixe : cote axe de traverse (mm)",
+          "when": {
+            "specCompound": [
+              "Allège fixe",
+              "Imposte et allège fixe"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specGlazingWE",
+          "label": "Vitrage : W.E.",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specGlazingAspect",
+          "label": "Aspect du vitrage",
+          "options": [
+            "Clair",
+            "G200",
+            "Autre — référence dans la composition"
+          ]
+        },
+        {
+          "key": "specVentilation",
+          "label": "Ventilation",
+          "options": [
+            "Sans ventilation",
+            "Mortaise seule",
+            "Aéraulique 15 m³/h",
+            "Aéraulique 22 m³/h",
+            "Aéraulique 30 m³/h",
+            "Phonique 38 dBA",
+            "Phonique 42 dBA",
+            "Hygroréglable EHA 30 — 37 dBA",
+            "Débit réglable"
+          ]
+        },
+        {
+          "key": "specVentDetails",
+          "label": "Ventilation : coloris, référence et vantail concerné",
+          "when": {
+            "specVentilation": [
+              "Mortaise seule",
+              "Aéraulique 15 m³/h",
+              "Aéraulique 22 m³/h",
+              "Aéraulique 30 m³/h",
+              "Phonique 38 dBA",
+              "Phonique 42 dBA",
+              "Hygroréglable EHA 30 — 37 dBA",
+              "Débit réglable"
+            ]
+          }
+        },
+        {
+          "key": "specBars",
+          "label": "Petits bois",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specBarsCode",
+          "label": "Code, largeur et coloris des petits bois",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specBarsHorizontal",
+          "label": "Petits bois horizontaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specBarsVertical",
+          "label": "Petits bois verticaux par vantail",
+          "when": {
+            "specBars": [
+              "Avec"
+            ]
+          },
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specRolling",
+          "label": "Volet roulant incorporé",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specRollingBox",
+          "label": "Coffre : code et référence selon devis",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingBlade",
+          "label": "Tablier : lame, référence et coloris",
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingOperation",
+          "label": "Manœuvre du volet",
+          "options": [
+            "Sangle",
+            "Tringle oscillante",
+            "Filaire",
+            "Radio SIMU FRS",
+            "Radio SOMFY IO"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingSide",
+          "label": "Côté de manœuvre — vue intérieure",
+          "options": [
+            "Gauche",
+            "Droite"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specRollingPosition",
+          "label": "Position du coffre",
+          "options": [
+            "1 — Derrière linteau",
+            "2 — Feuillure",
+            "3 — Tunnel"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specLambrequin",
+          "label": "Lambrequin",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specRolling": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specStore",
+          "label": "Store",
+          "options": [
+            "Sans",
+            "Store VENITIA",
+            "Store intégré au double vitrage"
+          ]
+        },
+        {
+          "key": "specStoreDetails",
+          "label": "Store : référence, coloris et commande",
+          "when": {
+            "specStore": [
+              "Store VENITIA",
+              "Store intégré au double vitrage"
+            ]
+          }
+        },
+        {
+          "key": "specPersiennes",
+          "label": "Persiennes PVC",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPersienneNarrow",
+          "label": "Lames de 116 mm",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneItalian",
+          "label": "Projection italienne",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneBeige",
+          "label": "Coloris beige 1015",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPersienneLock",
+          "label": "Serrure persiennes",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specPersiennes": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInside",
+          "label": "Habillage intérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimInsideTop",
+          "label": "Habillage intérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideBottom",
+          "label": "Habillage intérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideLeft",
+          "label": "Habillage intérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimInsideRight",
+          "label": "Habillage intérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimInside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutside",
+          "label": "Habillage extérieur",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTrimOutsideTop",
+          "label": "Habillage extérieur : traverse haute — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideBottom",
+          "label": "Habillage extérieur : traverse basse — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideLeft",
+          "label": "Habillage extérieur : montant gauche — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTrimOutsideRight",
+          "label": "Habillage extérieur : montant droit — profil, dimensions, coloris ou Sans",
+          "when": {
+            "specTrimOutside": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specHardwareSymmetry",
+          "label": "Ferrage symétrique : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareClosure",
+          "label": "Fermeture : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHandle",
+          "label": "Poignée / béquille : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareRestrictor",
+          "label": "Entrebâilleur / renvoi d’angle : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareHinges",
+          "label": "Paumelles / fiches : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareCovers",
+          "label": "Caches fiches / caches OB : référence exacte ou Sans"
+        },
+        {
+          "key": "specHardwareBolts",
+          "label": "Verrous : référence exacte ou Sans"
+        },
+        {
+          "key": "specHandleHeight",
+          "label": "Hauteur de poignée (mm)",
+          "number": "nonnegativeInteger"
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        },
+        {
+          "key": "specCompensation",
+          "label": "Cales de compensation",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specCompensationThickness",
+          "label": "Épaisseur des cales de compensation (mm)",
+          "number": "positiveInteger",
+          "when": {
+            "specCompensation": [
+              "Avec"
+            ]
+          }
+        }
+      ],
+      "variants": [
+        {
+          "value": "Neuf / dormant neuf",
+          "source": "analyse/207.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Tableau"
+          ]
+        },
+        {
+          "value": "Rénovation / dormant rénovation",
+          "source": "analyse/208.txt",
+          "measurementBases": [
+            "Fabrication",
+            "Passage"
+          ]
+        }
+      ]
+    },
+    "entry-fpee": {
+      "kind": "entry",
+      "sources": [
+        "analyse/084.txt"
+      ],
+      "fields": [
+        {
+          "key": "specAssembly",
+          "label": "Composition de l’ensemble",
+          "options": [
+            "Porte seule",
+            "Avec semi-fixe",
+            "Avec fixe latéral",
+            "Avec imposte",
+            "Composition multiple selon croquis"
+          ]
+        },
+        {
+          "key": "specSideModel",
+          "label": "Modèle du semi-fixe / fixe latéral",
+          "when": {
+            "specAssembly": [
+              "Avec semi-fixe",
+              "Avec fixe latéral",
+              "Composition multiple selon croquis"
+            ]
+          }
+        },
+        {
+          "key": "specSideWidth",
+          "label": "Largeur du semi-fixe / fixe latéral (mm)",
+          "when": {
+            "specAssembly": [
+              "Avec semi-fixe",
+              "Avec fixe latéral",
+              "Composition multiple selon croquis"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specSidePosition",
+          "label": "Position des éléments latéraux — vue intérieure",
+          "when": {
+            "specAssembly": [
+              "Avec semi-fixe",
+              "Avec fixe latéral",
+              "Composition multiple selon croquis"
+            ]
+          }
+        },
+        {
+          "key": "specTransomHeight",
+          "label": "Hauteur axe de traverse de l’imposte (mm)",
+          "when": {
+            "specAssembly": [
+              "Avec imposte",
+              "Composition multiple selon croquis"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specDoorGlazing",
+          "label": "Vitrage vantail : composition, décor et face selon devis"
+        },
+        {
+          "key": "specSideGlazing",
+          "label": "Vitrage des fixes / semi-fixes / imposte ou Sans"
+        },
+        {
+          "key": "specDoorSill",
+          "label": "Seuil : type, hauteur et référence"
+        },
+        {
+          "key": "specPosegauche",
+          "label": "Pose côté gauche",
+          "options": [
+            "Tunnel",
+            "Feuillure",
+            "Applique",
+            "Dépose totale",
+            "Rénovation"
+          ]
+        },
+        {
+          "key": "specPosedroite",
+          "label": "Pose côté droite",
+          "options": [
+            "Tunnel",
+            "Feuillure",
+            "Applique",
+            "Dépose totale",
+            "Rénovation"
+          ]
+        },
+        {
+          "key": "specPosehaute",
+          "label": "Pose côté haute",
+          "options": [
+            "Tunnel",
+            "Feuillure",
+            "Applique",
+            "Dépose totale",
+            "Rénovation"
+          ]
+        },
+        {
+          "key": "specDoorLining",
+          "label": "Doublage / tapées",
+          "options": [
+            "Sans tapées",
+            "80 mm",
+            "100 mm",
+            "120 mm",
+            "140 mm",
+            "160 mm",
+            "Autre selon devis"
+          ]
+        },
+        {
+          "key": "specDoorFrame",
+          "label": "Dormant : profil, référence, ailes et couleur"
+        },
+        {
+          "key": "specDoorFixing",
+          "label": "Fixations usine",
+          "options": [
+            "Pattes",
+            "Prépercé Ø6",
+            "Autre selon devis",
+            "Sans"
+          ]
+        },
+        {
+          "key": "specCylinder",
+          "label": "Cylindre : niveau, nombre de clés, organigramme ou standard"
+        },
+        {
+          "key": "specHandleInside",
+          "label": "Poignée intérieure : modèle et finition"
+        },
+        {
+          "key": "specHandleOutside",
+          "label": "Poignée / barre de tirage extérieure : modèle, longueur et finition"
+        },
+        {
+          "key": "specHandlePosition",
+          "label": "Hauteur / position des poignées et barre de tirage"
+        },
+        {
+          "key": "specDoorBars",
+          "label": "Petits bois",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorBarsDetails",
+          "label": "Petits bois : références, quantités et emplacement",
+          "when": {
+            "specDoorBars": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorPanel",
+          "label": "Panneau de soubassement",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorPanelDetails",
+          "label": "Panneau de soubassement : références, quantités et emplacement",
+          "when": {
+            "specDoorPanel": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorGrille",
+          "label": "Grille",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorGrilleDetails",
+          "label": "Grille : références, quantités et emplacement",
+          "when": {
+            "specDoorGrille": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorMail",
+          "label": "Boîte aux lettres",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorMailDetails",
+          "label": "Boîte aux lettres : références, quantités et emplacement",
+          "when": {
+            "specDoorMail": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorPeep",
+          "label": "Judas",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorPeepDetails",
+          "label": "Judas : références, quantités et emplacement",
+          "when": {
+            "specDoorPeep": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorKnocker",
+          "label": "Heurtoir",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorKnockerDetails",
+          "label": "Heurtoir : références, quantités et emplacement",
+          "when": {
+            "specDoorKnocker": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorCloser",
+          "label": "Ferme-porte",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorCloserDetails",
+          "label": "Ferme-porte : références, quantités et emplacement",
+          "when": {
+            "specDoorCloser": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorElectric",
+          "label": "Gâche électrique / contrôle d’accès",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorElectricDetails",
+          "label": "Gâche électrique / contrôle d’accès : références, quantités et emplacement",
+          "when": {
+            "specDoorElectric": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specModelOptions",
+          "label": "Options spécifiques au modèle : références, faces et coloris ou Sans",
+          "multiline": true
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        }
+      ]
+    },
+    "entry-belm": {
+      "kind": "entry",
+      "sources": [
+        "analyse/057.txt"
+      ],
+      "fields": [
+        {
+          "key": "modelRef",
+          "label": "Modèle BEL’M ALU 80 — tarif fourni",
+          "options": [
+            "ABYSSE",
+            "AKIMEL",
+            "ALINEA",
+            "ARAPAO",
+            "ASTERIA",
+            "ATHENA",
+            "AZUR",
+            "BELLEVILLE",
+            "CATAWA",
+            "CHRYSTAL",
+            "DEDALE",
+            "DUNE",
+            "ECUME",
+            "EDGAR",
+            "ERIE",
+            "ESCALE",
+            "FLAVIE",
+            "GAIA",
+            "GALET",
+            "HARRICANA",
+            "HELIOPOLIS",
+            "HERMIONE",
+            "ISAAC",
+            "JACKSON",
+            "KAYAPO",
+            "LANGEAIS",
+            "LITUANE",
+            "LOTUS",
+            "MAQUIS",
+            "METEORE",
+            "METIS",
+            "MONTREAL",
+            "NOE",
+            "ODYSEE",
+            "OLYMPIE",
+            "OPALE",
+            "ORIGAMI",
+            "OXYGENE",
+            "PANTHEON",
+            "PHOSPHORE",
+            "PURE",
+            "RIVA",
+            "SIVA",
+            "TOPAZE",
+            "VIRGULE",
+            "WINDSOR",
+            "ZEN"
+          ]
+        },
+        {
+          "key": "specAssembly",
+          "label": "Composition de l’ensemble",
+          "options": [
+            "Porte seule",
+            "Avec semi-fixe",
+            "Avec fixe latéral",
+            "Avec imposte",
+            "Composition multiple selon croquis"
+          ]
+        },
+        {
+          "key": "specSideModel",
+          "label": "Modèle du semi-fixe / fixe latéral",
+          "when": {
+            "specAssembly": [
+              "Avec semi-fixe",
+              "Avec fixe latéral",
+              "Composition multiple selon croquis"
+            ]
+          }
+        },
+        {
+          "key": "specSideWidth",
+          "label": "Largeur du semi-fixe / fixe latéral (mm)",
+          "when": {
+            "specAssembly": [
+              "Avec semi-fixe",
+              "Avec fixe latéral",
+              "Composition multiple selon croquis"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specSidePosition",
+          "label": "Position des éléments latéraux — vue intérieure",
+          "when": {
+            "specAssembly": [
+              "Avec semi-fixe",
+              "Avec fixe latéral",
+              "Composition multiple selon croquis"
+            ]
+          }
+        },
+        {
+          "key": "specTransomHeight",
+          "label": "Hauteur axe de traverse de l’imposte (mm)",
+          "when": {
+            "specAssembly": [
+              "Avec imposte",
+              "Composition multiple selon croquis"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specDoorGlazing",
+          "label": "Vitrage vantail : composition, décor et face selon devis"
+        },
+        {
+          "key": "specSideGlazing",
+          "label": "Vitrage des fixes / semi-fixes / imposte ou Sans"
+        },
+        {
+          "key": "specDoorSill",
+          "label": "Seuil : type, hauteur et référence"
+        },
+        {
+          "key": "specPosegauche",
+          "label": "Pose côté gauche",
+          "options": [
+            "Tunnel",
+            "Feuillure",
+            "Applique",
+            "Dépose totale",
+            "Rénovation"
+          ]
+        },
+        {
+          "key": "specPosedroite",
+          "label": "Pose côté droite",
+          "options": [
+            "Tunnel",
+            "Feuillure",
+            "Applique",
+            "Dépose totale",
+            "Rénovation"
+          ]
+        },
+        {
+          "key": "specPosehaute",
+          "label": "Pose côté haute",
+          "options": [
+            "Tunnel",
+            "Feuillure",
+            "Applique",
+            "Dépose totale",
+            "Rénovation"
+          ]
+        },
+        {
+          "key": "specDoorLining",
+          "label": "Doublage / tapées",
+          "options": [
+            "Sans tapées",
+            "80 mm",
+            "100 mm",
+            "120 mm",
+            "140 mm",
+            "160 mm",
+            "Autre selon devis"
+          ]
+        },
+        {
+          "key": "specDoorFrame",
+          "label": "Dormant : profil, référence, ailes et couleur"
+        },
+        {
+          "key": "specDoorFixing",
+          "label": "Fixations usine",
+          "options": [
+            "Pattes",
+            "Prépercé Ø6",
+            "Autre selon devis",
+            "Sans"
+          ]
+        },
+        {
+          "key": "specCylinder",
+          "label": "Cylindre : niveau, nombre de clés, organigramme ou standard"
+        },
+        {
+          "key": "specHandleInside",
+          "label": "Poignée intérieure : modèle et finition"
+        },
+        {
+          "key": "specHandleOutside",
+          "label": "Poignée / barre de tirage extérieure : modèle, longueur et finition"
+        },
+        {
+          "key": "specHandlePosition",
+          "label": "Hauteur / position des poignées et barre de tirage"
+        },
+        {
+          "key": "specDoorBars",
+          "label": "Petits bois",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorBarsDetails",
+          "label": "Petits bois : références, quantités et emplacement",
+          "when": {
+            "specDoorBars": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorPanel",
+          "label": "Panneau de soubassement",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorPanelDetails",
+          "label": "Panneau de soubassement : références, quantités et emplacement",
+          "when": {
+            "specDoorPanel": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorGrille",
+          "label": "Grille",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorGrilleDetails",
+          "label": "Grille : références, quantités et emplacement",
+          "when": {
+            "specDoorGrille": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorMail",
+          "label": "Boîte aux lettres",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorMailDetails",
+          "label": "Boîte aux lettres : références, quantités et emplacement",
+          "when": {
+            "specDoorMail": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorPeep",
+          "label": "Judas",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorPeepDetails",
+          "label": "Judas : références, quantités et emplacement",
+          "when": {
+            "specDoorPeep": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorKnocker",
+          "label": "Heurtoir",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorKnockerDetails",
+          "label": "Heurtoir : références, quantités et emplacement",
+          "when": {
+            "specDoorKnocker": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorCloser",
+          "label": "Ferme-porte",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorCloserDetails",
+          "label": "Ferme-porte : références, quantités et emplacement",
+          "when": {
+            "specDoorCloser": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specDoorElectric",
+          "label": "Gâche électrique / contrôle d’accès",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specDoorElectricDetails",
+          "label": "Gâche électrique / contrôle d’accès : références, quantités et emplacement",
+          "when": {
+            "specDoorElectric": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specModelOptions",
+          "label": "Options spécifiques au modèle : références, faces et coloris ou Sans",
+          "multiline": true
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        },
+        {
+          "key": "specBelmFrame",
+          "label": "Dormant BEL’M",
+          "options": [
+            "Standard aile 15",
+            "Double rainure",
+            "Réduit ALU 80",
+            "Recouvrement"
+          ]
+        },
+        {
+          "key": "specBelmBasis",
+          "label": "Référentiel des dimensions BEL’M",
+          "options": [
+            "Dos de dormant",
+            "Tableau",
+            "Hors tout ailes comprises",
+            "Passage dormant existant — jeux non déduits"
+          ]
+        },
+        {
+          "key": "specBelmTopRail",
+          "label": "Traverse haute double rainure",
+          "options": [
+            "Standard",
+            "Élargie"
+          ],
+          "when": {
+            "specBelmFrame": [
+              "Double rainure"
+            ]
+          }
+        },
+        {
+          "key": "specBelmTopRailHeight",
+          "label": "Élargissement traverse haute (mm)",
+          "options": [
+            "25",
+            "50",
+            "75",
+            "100",
+            "125",
+            "150",
+            "200"
+          ],
+          "when": {
+            "specBelmFrame": [
+              "Double rainure"
+            ],
+            "specBelmTopRail": [
+              "Élargie"
+            ]
+          }
+        },
+        {
+          "key": "specBelmMoulding",
+          "label": "Moulure de recouvrement",
+          "options": [
+            "Contemporaine 40 mm",
+            "Contemporaine 60 mm",
+            "Classique 40 mm",
+            "Classique 60 mm"
+          ],
+          "when": {
+            "specBelmFrame": [
+              "Recouvrement"
+            ]
+          }
+        },
+        {
+          "key": "specBelmInteriorFinish",
+          "label": "Finition intérieure BEL’M",
+          "options": [
+            "Satiné",
+            "Texturé"
+          ]
+        },
+        {
+          "key": "specBelmExteriorFinish",
+          "label": "Finition extérieure BEL’M",
+          "options": [
+            "Satiné",
+            "Texturé"
+          ]
+        }
+      ]
+    },
+    "shutter-fpee": {
+      "kind": "shutter",
+      "sources": [
+        "analyse/073.txt"
+      ],
+      "fields": [
+        {
+          "key": "specShutterShape",
+          "label": "Forme du volet",
+          "options": [
+            "Rectangulaire",
+            "Cintrée"
+          ]
+        },
+        {
+          "key": "specArchMode",
+          "label": "Cintre : type de cote",
+          "options": [
+            "Grande hauteur et flèche",
+            "Grande hauteur et bas de cintre"
+          ],
+          "when": {
+            "specShutterShape": [
+              "Cintrée"
+            ]
+          }
+        },
+        {
+          "key": "specArchValue",
+          "label": "Flèche / hauteur bas de cintre (mm)",
+          "when": {
+            "specShutterShape": [
+              "Cintrée"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specRebate",
+          "label": "Feuillures maçonnerie",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specRebateCode",
+          "label": "Code et cotes de feuillures X / Y selon schéma",
+          "when": {
+            "specRebate": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specShutterBasis",
+          "label": "Référentiel des cotes",
+          "options": [
+            "Tableau / maçonnerie",
+            "Exécution / fabrication"
+          ]
+        },
+        {
+          "key": "specMeasureLeftHeight",
+          "label": "Hauteur tableau gauche (mm)",
+          "when": {
+            "specShutterBasis": [
+              "Tableau / maçonnerie"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specMeasureRightHeight",
+          "label": "Hauteur tableau droite (mm)",
+          "when": {
+            "specShutterBasis": [
+              "Tableau / maçonnerie"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specMeasureTopWidth",
+          "label": "Largeur tableau haute (mm)",
+          "when": {
+            "specShutterBasis": [
+              "Tableau / maçonnerie"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specMeasureMiddleWidth",
+          "label": "Largeur tableau milieu (mm)",
+          "when": {
+            "specShutterBasis": [
+              "Tableau / maçonnerie"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specMeasureBottomWidth",
+          "label": "Largeur tableau basse (mm)",
+          "when": {
+            "specShutterBasis": [
+              "Tableau / maçonnerie"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specHingeDiameter",
+          "label": "Diamètre des gonds (mm)",
+          "number": "positiveNumber",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftA",
+          "label": "Cote gond gauche vue INT / A (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftB",
+          "label": "Cote gond gauche vue INT / B (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftC",
+          "label": "Cote gond gauche vue INT / C (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftD",
+          "label": "Cote gond gauche vue INT / D (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftE",
+          "label": "Cote gond gauche vue INT / E (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightA",
+          "label": "Cote gond droite vue INT / A (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightB",
+          "label": "Cote gond droite vue INT / B (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightC",
+          "label": "Cote gond droite vue INT / C (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightD",
+          "label": "Cote gond droite vue INT / D (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightE",
+          "label": "Cote gond droite vue INT / E (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specPreframe",
+          "label": "Précadre aluminium",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPreframeSides",
+          "label": "Précadre : répartition",
+          "options": [
+            "Trois côtés + joint brosse bas",
+            "Quatre côtés"
+          ],
+          "when": {
+            "specPreframe": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPreframeWings",
+          "label": "Précadre : ailes",
+          "options": [
+            "20 mm",
+            "40 mm",
+            "60 mm"
+          ],
+          "when": {
+            "specPreframe": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPreframeFixing",
+          "label": "Précadre : fixations",
+          "options": [
+            "Avec vérins",
+            "Sans vérins",
+            "Perçage Ø6,10"
+          ],
+          "when": {
+            "specPreframe": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPreframeColor",
+          "label": "Précadre : coloris / RAL",
+          "when": {
+            "specPreframe": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specShutterPack",
+          "label": "Pack accessoires",
+          "options": [
+            "Sans pack",
+            "Classique",
+            "Contemporain",
+            "Référence fabricant selon devis"
+          ]
+        },
+        {
+          "key": "specCentralCover",
+          "label": "Couvre-joint central",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPeripheralStop",
+          "label": "Battue périphérique : référence ou Sans"
+        },
+        {
+          "key": "specShutterMotor",
+          "label": "Motorisation des volets",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specShutterMotorRef",
+          "label": "Motorisation : référence et équipements",
+          "when": {
+            "specShutterMotor": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTableDepth",
+          "label": "Profondeur tableau pour motorisation (mm)",
+          "when": {
+            "specShutterMotor": [
+              "Avec"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specHingeType",
+          "label": "Gonds : type, référence, couleur ou Sans",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specStops",
+          "label": "Arrêts : type, référence, couleur ou Sans"
+        },
+        {
+          "key": "specEspagnolette",
+          "label": "Espagnolette / crémone / poignée : références, hauteur et couleur"
+        },
+        {
+          "key": "specAccessories",
+          "label": "Ferrures, pentures, serrure et autres accessoires : références, quantités ou Sans",
+          "multiline": true
+        },
+        {
+          "key": "specTouchup",
+          "label": "Stick de retouche",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTouchupRAL",
+          "label": "RAL du stick de retouche",
+          "when": {
+            "specTouchup": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPVCModel",
+          "label": "Gamme volet PVC",
+          "options": [
+            "HELENE 24 mm",
+            "SOPHIE 24 mm",
+            "ISABELLE 24 mm",
+            "LUCIE 28 mm",
+            "KATIE 28 mm",
+            "ANNIE 28 mm",
+            "NATHALIE 36 mm — lame ajourée",
+            "NATHALIE 36 mm — lame non ajourée",
+            "NATHALIE 36 mm — lame pleine"
+          ],
+          "when": {
+            "shutterMaterial": [
+              "PVC"
+            ]
+          }
+        },
+        {
+          "key": "specALUModel",
+          "label": "Gamme volet aluminium",
+          "options": [
+            "ELENA",
+            "SOFIA",
+            "ISA",
+            "LUCIA",
+            "KATIA",
+            "ANNA",
+            "NATALIA — lame ajourée",
+            "NATALIA personnalisable",
+            "CECILIA",
+            "CECILIA + jonc"
+          ],
+          "when": {
+            "shutterMaterial": [
+              "ALU"
+            ]
+          }
+        },
+        {
+          "key": "specInvisibleHinges",
+          "label": "Paumelles invisibles",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "specALUModel": [
+              "CECILIA",
+              "CECILIA + jonc"
+            ]
+          }
+        },
+        {
+          "key": "specJonc",
+          "label": "Jonc décoratif",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specJoncRAL",
+          "label": "RAL du jonc",
+          "when": {
+            "specJonc": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specIntermediateRail",
+          "label": "Traverse intermédiaire / hauteur d’ajourage ou Sans"
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        }
+      ]
+    },
+    "shutter-ehret": {
+      "kind": "shutter",
+      "sources": [
+        "analyse/204.txt"
+      ],
+      "fields": [
+        {
+          "key": "specShutterShape",
+          "label": "Forme du volet",
+          "options": [
+            "Rectangulaire",
+            "Cintrée"
+          ]
+        },
+        {
+          "key": "specArchMode",
+          "label": "Cintre : type de cote",
+          "options": [
+            "Grande hauteur et flèche",
+            "Grande hauteur et bas de cintre"
+          ],
+          "when": {
+            "specShutterShape": [
+              "Cintrée"
+            ]
+          }
+        },
+        {
+          "key": "specArchValue",
+          "label": "Flèche / hauteur bas de cintre (mm)",
+          "when": {
+            "specShutterShape": [
+              "Cintrée"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specRebate",
+          "label": "Feuillures maçonnerie",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specRebateCode",
+          "label": "Code et cotes de feuillures X / Y selon schéma",
+          "when": {
+            "specRebate": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specShutterBasis",
+          "label": "Référentiel des cotes",
+          "options": [
+            "Tableau / maçonnerie"
+          ]
+        },
+        {
+          "key": "specMeasureLeftHeight",
+          "label": "Hauteur tableau gauche (mm)",
+          "when": {
+            "specShutterBasis": [
+              "Tableau / maçonnerie"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specMeasureRightHeight",
+          "label": "Hauteur tableau droite (mm)",
+          "when": {
+            "specShutterBasis": [
+              "Tableau / maçonnerie"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specMeasureTopWidth",
+          "label": "Largeur tableau haute (mm)",
+          "when": {
+            "specShutterBasis": [
+              "Tableau / maçonnerie"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specMeasureMiddleWidth",
+          "label": "Largeur tableau milieu (mm)",
+          "when": {
+            "specShutterBasis": [
+              "Tableau / maçonnerie"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specMeasureBottomWidth",
+          "label": "Largeur tableau basse (mm)",
+          "when": {
+            "specShutterBasis": [
+              "Tableau / maçonnerie"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specHingeDiameter",
+          "label": "Diamètre des gonds (mm)",
+          "number": "positiveNumber",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftB",
+          "label": "Cote gond gauche vue INT / B (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftC",
+          "label": "Cote gond gauche vue INT / C (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftE",
+          "label": "Cote gond gauche vue INT / E (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftF",
+          "label": "Cote gond gauche vue INT / F (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftX",
+          "label": "Cote gond gauche vue INT / X (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftY",
+          "label": "Cote gond gauche vue INT / Y (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeLeftZ",
+          "label": "Cote gond gauche vue INT / Z (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightB",
+          "label": "Cote gond droite vue INT / B (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightC",
+          "label": "Cote gond droite vue INT / C (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightE",
+          "label": "Cote gond droite vue INT / E (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightF",
+          "label": "Cote gond droite vue INT / F (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightX",
+          "label": "Cote gond droite vue INT / X (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightY",
+          "label": "Cote gond droite vue INT / Y (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specHingeRightZ",
+          "label": "Cote gond droite vue INT / Z (mm, 0 si sans objet)",
+          "number": "nonnegativeInteger",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specPreframe",
+          "label": "Précadre aluminium",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPreframeSides",
+          "label": "Précadre : répartition",
+          "options": [
+            "Trois côtés + joint brosse bas",
+            "Quatre côtés"
+          ],
+          "when": {
+            "specPreframe": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPreframeWings",
+          "label": "Précadre : ailes",
+          "options": [
+            "20 mm",
+            "40 mm",
+            "60 mm"
+          ],
+          "when": {
+            "specPreframe": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPreframeFixing",
+          "label": "Précadre : fixations",
+          "options": [
+            "Avec vérins",
+            "Sans vérins",
+            "Perçage Ø6,10"
+          ],
+          "when": {
+            "specPreframe": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specPreframeColor",
+          "label": "Précadre : coloris / RAL",
+          "when": {
+            "specPreframe": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specShutterPack",
+          "label": "Pack accessoires",
+          "options": [
+            "Sans pack",
+            "Classique",
+            "Contemporain",
+            "Référence fabricant selon devis"
+          ]
+        },
+        {
+          "key": "specCentralCover",
+          "label": "Couvre-joint central",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPeripheralStop",
+          "label": "Battue périphérique : référence ou Sans"
+        },
+        {
+          "key": "specShutterMotor",
+          "label": "Motorisation des volets",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specShutterMotorRef",
+          "label": "Motorisation : référence et équipements",
+          "when": {
+            "specShutterMotor": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specTableDepth",
+          "label": "Profondeur tableau pour motorisation (mm)",
+          "when": {
+            "specShutterMotor": [
+              "Avec"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specHingeType",
+          "label": "Gonds : type, référence, couleur ou Sans",
+          "when": {
+            "poseMode": [
+              "Gonds existants conservés",
+              "Nouveaux gonds à l’emplacement des anciens",
+              "Nouveaux gonds à nouvel emplacement"
+            ]
+          }
+        },
+        {
+          "key": "specStops",
+          "label": "Arrêts : type, référence, couleur ou Sans"
+        },
+        {
+          "key": "specEspagnolette",
+          "label": "Espagnolette / crémone / poignée : références, hauteur et couleur"
+        },
+        {
+          "key": "specAccessories",
+          "label": "Ferrures, pentures, serrure et autres accessoires : références, quantités ou Sans",
+          "multiline": true
+        },
+        {
+          "key": "specTouchup",
+          "label": "Stick de retouche",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTouchupRAL",
+          "label": "RAL du stick de retouche",
+          "when": {
+            "specTouchup": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specEhretMounting",
+          "label": "Type de montage et paquet de prémontage : code fabricant"
+        },
+        {
+          "key": "specEhretAccessorySurface",
+          "label": "Finition accessoires",
+          "options": [
+            "SMF — structuré mat fin",
+            "Satiné brillant"
+          ]
+        },
+        {
+          "key": "specEhretAccessoryPalette",
+          "label": "Nuancier accessoires",
+          "options": [
+            "RAL",
+            "NCS",
+            "VSR",
+            "Divers"
+          ]
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        }
+      ]
+    },
+    "rolling-flo": {
+      "kind": "rolling",
+      "sources": [
+        "analyse/069.txt"
+      ],
+      "fields": [
+        {
+          "key": "specSupply",
+          "label": "Fourniture",
+          "options": [
+            "Volet complet",
+            "Axe seul",
+            "Coulisses seules",
+            "Tablier seul"
+          ]
+        },
+        {
+          "key": "specManualMode",
+          "label": "Manœuvre manuelle",
+          "options": [
+            "Tringle oscillante",
+            "Sangle",
+            "Tirage direct"
+          ],
+          "when": {
+            "operation": [
+              "Manuelle"
+            ]
+          }
+        },
+        {
+          "key": "specRod",
+          "label": "Tringle",
+          "options": [
+            "Fixe",
+            "Décrochable"
+          ],
+          "when": {
+            "operation": [
+              "Manuelle"
+            ],
+            "specManualMode": [
+              "Tringle oscillante"
+            ]
+          }
+        },
+        {
+          "key": "specRodLength",
+          "label": "Longueur tringle (mm)",
+          "when": {
+            "operation": [
+              "Manuelle"
+            ],
+            "specManualMode": [
+              "Tringle oscillante"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specRodExit",
+          "label": "Sortie tringle : numéro selon schéma",
+          "when": {
+            "operation": [
+              "Manuelle"
+            ],
+            "specManualMode": [
+              "Tringle oscillante"
+            ]
+          }
+        },
+        {
+          "key": "specDirectLock",
+          "label": "Tirage direct : fermeture",
+          "options": [
+            "Serrure",
+            "Verrou"
+          ],
+          "when": {
+            "operation": [
+              "Manuelle"
+            ],
+            "specManualMode": [
+              "Tirage direct"
+            ]
+          }
+        },
+        {
+          "key": "specDirectPosition",
+          "label": "Fermeture sur",
+          "options": [
+            "Lame finale",
+            "Lame intermédiaire"
+          ],
+          "when": {
+            "operation": [
+              "Manuelle"
+            ],
+            "specManualMode": [
+              "Tirage direct"
+            ]
+          }
+        },
+        {
+          "key": "specMotor",
+          "label": "Technologie moteur",
+          "options": [
+            "Filaire",
+            "Radio",
+            "Solaire"
+          ],
+          "when": {
+            "operation": [
+              "Motorisée"
+            ]
+          }
+        },
+        {
+          "key": "specMotorControl",
+          "label": "Commande : inverseur / radio / horloge — référence et pose",
+          "when": {
+            "operation": [
+              "Motorisée"
+            ]
+          }
+        },
+        {
+          "key": "specEmergency",
+          "label": "Manœuvre de secours",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "operation": [
+              "Motorisée"
+            ]
+          }
+        },
+        {
+          "key": "specEmergencyExit",
+          "label": "Sortie et équipements du secours",
+          "when": {
+            "operation": [
+              "Motorisée"
+            ],
+            "specEmergency": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specGuideDrillingLeft",
+          "label": "Perçage coulisse gauche — code usine",
+          "options": [
+            "F",
+            "A",
+            "S",
+            "Autre selon schéma"
+          ]
+        },
+        {
+          "key": "specGuideDrillingRight",
+          "label": "Perçage coulisse droite — code usine",
+          "options": [
+            "F",
+            "A",
+            "S",
+            "Autre selon schéma"
+          ]
+        },
+        {
+          "key": "specGuideWing",
+          "label": "Coulisses à ailes",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specBottomStop",
+          "label": "Arrêt bas de coulisses",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTopform",
+          "label": "Lame finale Topform",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specReinforced",
+          "label": "Coulisses renforcées",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specLambrequin",
+          "label": "Lambrequin",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specLambrequinModel",
+          "label": "Modèle du lambrequin",
+          "options": [
+            "RÉUNION",
+            "MARTINIQUE",
+            "GUADELOUPE",
+            "MADAGASCAR",
+            "CANARIES",
+            "BALÉARES",
+            "Autre selon devis"
+          ],
+          "when": {
+            "specLambrequin": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specLambrequinColor",
+          "label": "Coloris lambrequin",
+          "when": {
+            "specLambrequin": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specControlIndividual",
+          "label": "Commande individuelle supplémentaire",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specControlIndividualRef",
+          "label": "Commande individuelle supplémentaire : référence et quantité",
+          "when": {
+            "specControlIndividual": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specControlGeneral",
+          "label": "Commande générale",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specControlGeneralRef",
+          "label": "Commande générale : référence et quantité",
+          "when": {
+            "specControlGeneral": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specControlClock",
+          "label": "Horloge",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specControlClockRef",
+          "label": "Horloge : référence et quantité",
+          "when": {
+            "specControlClock": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specControlConnected",
+          "label": "Maison connectée",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specControlConnectedRef",
+          "label": "Maison connectée : référence et quantité",
+          "when": {
+            "specControlConnected": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specFloBlade",
+          "label": "Type de lames FLO",
+          "options": [
+            "XS 35",
+            "S40",
+            "L42",
+            "XL42",
+            "XXL55",
+            "S40 TH",
+            "PVC 40"
+          ]
+        },
+        {
+          "key": "specFloComponents",
+          "label": "Élément seul : dimensions, axe, attaches, coulisses et équipements",
+          "when": {
+            "specSupply": [
+              "Axe seul",
+              "Coulisses seules",
+              "Tablier seul"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        },
+        {
+          "key": "specFloAction",
+          "label": "Action commerciale FLO",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specExtensia",
+          "label": "Garantie complémentaire Extensia",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specExtensiaIdentity",
+          "label": "Extensia : coordonnées client à transmettre volontairement à FLO",
+          "when": {
+            "specExtensia": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        }
+      ]
+    },
+    "rolling-flip": {
+      "kind": "rolling",
+      "sources": [
+        "analyse/217.txt"
+      ],
+      "fields": [
+        {
+          "key": "specManualMode",
+          "label": "Manœuvre manuelle",
+          "options": [
+            "Tringle oscillante",
+            "Sangle",
+            "Tirage direct"
+          ],
+          "when": {
+            "operation": [
+              "Manuelle"
+            ]
+          }
+        },
+        {
+          "key": "specRod",
+          "label": "Tringle",
+          "options": [
+            "Fixe",
+            "Décrochable"
+          ],
+          "when": {
+            "operation": [
+              "Manuelle"
+            ],
+            "specManualMode": [
+              "Tringle oscillante"
+            ]
+          }
+        },
+        {
+          "key": "specRodLength",
+          "label": "Longueur tringle (mm)",
+          "when": {
+            "operation": [
+              "Manuelle"
+            ],
+            "specManualMode": [
+              "Tringle oscillante"
+            ]
+          },
+          "number": "positiveInteger"
+        },
+        {
+          "key": "specRodExit",
+          "label": "Sortie tringle : numéro selon schéma",
+          "when": {
+            "operation": [
+              "Manuelle"
+            ],
+            "specManualMode": [
+              "Tringle oscillante"
+            ]
+          }
+        },
+        {
+          "key": "specDirectLock",
+          "label": "Tirage direct : fermeture",
+          "options": [
+            "Serrure",
+            "Verrou"
+          ],
+          "when": {
+            "operation": [
+              "Manuelle"
+            ],
+            "specManualMode": [
+              "Tirage direct"
+            ]
+          }
+        },
+        {
+          "key": "specDirectPosition",
+          "label": "Fermeture sur",
+          "options": [
+            "Lame finale",
+            "Lame intermédiaire"
+          ],
+          "when": {
+            "operation": [
+              "Manuelle"
+            ],
+            "specManualMode": [
+              "Tirage direct"
+            ]
+          }
+        },
+        {
+          "key": "specMotor",
+          "label": "Technologie moteur",
+          "options": [
+            "Filaire FLIP",
+            "Filaire SOMFY",
+            "Radio FLIP",
+            "Radio RTS",
+            "Radio IO",
+            "Radio RS100",
+            "Secours filaire",
+            "Secours radio RTS"
+          ],
+          "when": {
+            "operation": [
+              "Motorisée"
+            ]
+          }
+        },
+        {
+          "key": "specMotorControl",
+          "label": "Commande : inverseur / radio / horloge — référence et pose",
+          "when": {
+            "operation": [
+              "Motorisée"
+            ]
+          }
+        },
+        {
+          "key": "specEmergency",
+          "label": "Manœuvre de secours",
+          "options": [
+            "Sans",
+            "Avec"
+          ],
+          "when": {
+            "operation": [
+              "Motorisée"
+            ]
+          }
+        },
+        {
+          "key": "specEmergencyExit",
+          "label": "Sortie et équipements du secours",
+          "when": {
+            "operation": [
+              "Motorisée"
+            ],
+            "specEmergency": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specGuideDrillingLeft",
+          "label": "Perçage coulisse gauche — code usine",
+          "options": [
+            "F",
+            "A",
+            "S",
+            "Autre selon schéma"
+          ]
+        },
+        {
+          "key": "specGuideDrillingRight",
+          "label": "Perçage coulisse droite — code usine",
+          "options": [
+            "F",
+            "A",
+            "S",
+            "Autre selon schéma"
+          ]
+        },
+        {
+          "key": "specGuideWing",
+          "label": "Coulisses à ailes",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specBottomStop",
+          "label": "Arrêt bas de coulisses",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specTopform",
+          "label": "Lame finale Topform",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specReinforced",
+          "label": "Coulisses renforcées",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specLambrequin",
+          "label": "Lambrequin",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specLambrequinModel",
+          "label": "Modèle du lambrequin",
+          "options": [
+            "RÉUNION",
+            "MARTINIQUE",
+            "GUADELOUPE",
+            "MADAGASCAR",
+            "CANARIES",
+            "BALÉARES",
+            "Autre selon devis"
+          ],
+          "when": {
+            "specLambrequin": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specLambrequinColor",
+          "label": "Coloris lambrequin",
+          "when": {
+            "specLambrequin": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specControlIndividual",
+          "label": "Commande individuelle supplémentaire",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specControlIndividualRef",
+          "label": "Commande individuelle supplémentaire : référence et quantité",
+          "when": {
+            "specControlIndividual": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specControlGeneral",
+          "label": "Commande générale",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specControlGeneralRef",
+          "label": "Commande générale : référence et quantité",
+          "when": {
+            "specControlGeneral": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specControlClock",
+          "label": "Horloge",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specControlClockRef",
+          "label": "Horloge : référence et quantité",
+          "when": {
+            "specControlClock": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specControlConnected",
+          "label": "Maison connectée",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specControlConnectedRef",
+          "label": "Maison connectée : référence et quantité",
+          "when": {
+            "specControlConnected": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specFlipBlade",
+          "label": "Type de lames FLIP",
+          "options": [
+            "PVC 9 mm",
+            "ALU 9 mm",
+            "ALU 14 mm",
+            "ALU extrudé 9 mm"
+          ]
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        }
+      ]
+    },
+    "garage-gypass": {
+      "kind": "garage",
+      "sources": [
+        "analyse/206.txt"
+      ],
+      "fields": [
+        {
+          "key": "specDeliveryWeek",
+          "label": "Semaine de livraison souhaitée",
+          "number": "week"
+        },
+        {
+          "key": "specClearance",
+          "label": "Dégagement total de la baie et des rails",
+          "options": [
+            "Sans",
+            "Avec"
+          ]
+        },
+        {
+          "key": "specPaint",
+          "label": "Traitement de surface",
+          "options": [
+            "Blanche",
+            "Thermolaquée",
+            "Sablée",
+            "Autre RAL selon devis"
+          ]
+        },
+        {
+          "key": "specMotorSupplier",
+          "label": "Motorisation fournie par",
+          "options": [
+            "GYPASS",
+            "Par vos soins"
+          ],
+          "when": {
+            "operation": [
+              "Motorisée"
+            ]
+          }
+        },
+        {
+          "key": "specMotorOptions",
+          "label": "Options motorisation : références, quantités ou Sans",
+          "when": {
+            "operation": [
+              "Motorisée"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specWindowMotif",
+          "label": "Motif des hublots : numéro fabricant",
+          "when": {
+            "windowsOption": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specWindowGlazing",
+          "label": "Vitrage des hublots",
+          "options": [
+            "Feuilleté transparent",
+            "Autre selon devis"
+          ],
+          "when": {
+            "windowsOption": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specWindowCells",
+          "label": "Positions hublots : une position par hublot, séparée par point-virgule",
+          "when": {
+            "windowsOption": [
+              "Avec"
+            ]
+          },
+          "multiline": true
+        },
+        {
+          "key": "specWicketDiagram",
+          "label": "Schéma portillon : code fabricant / sens / position",
+          "when": {
+            "wicket": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specWicketPanel",
+          "label": "Panneau portant la béquille",
+          "options": [
+            "Deuxième panneau depuis le bas",
+            "Troisième panneau depuis le bas — contrainte technique"
+          ],
+          "when": {
+            "wicket": [
+              "Avec"
+            ]
+          }
+        },
+        {
+          "key": "specGarageTrims",
+          "label": "Habillages : références, quantités, coloris ou Sans",
+          "multiline": true
+        },
+        {
+          "key": "specGarageOther",
+          "label": "Divers : serrure, sécurité et accessoires — références ou Sans",
+          "multiline": true
+        },
+        {
+          "key": "specFactoryNotes",
+          "label": "Remarques techniques destinées à l’usine",
+          "multiline": true,
+          "required": false
+        },
+        {
+          "key": "specReferenceReview",
+          "label": "Contrôle des références et compatibilités",
+          "options": [
+            "À vérifier avec le fabricant",
+            "Devis et références vérifiés avec le fabricant"
+          ]
+        }
+      ]
+    }
+  }
+}

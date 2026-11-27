@@ -1,0 +1,566 @@
+{
+  "ABYSSE": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1095
+  },
+  "AKIMEL": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      865,
+      819
+    ],
+    "widthMax": 1095
+  },
+  "ALINEA": {
+    "heightMin": [
+      1748,
+      1725
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      855,
+      809
+    ],
+    "widthMax": 1295
+  },
+  "ARAPAO": {
+    "heightMin": [
+      2098,
+      2075
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      895,
+      849
+    ],
+    "widthMax": 1095
+  },
+  "ASTERIA": {
+    "heightMin": [
+      1878,
+      1855
+    ],
+    "heightMax": 2298,
+    "widthMin": [
+      835,
+      789
+    ],
+    "widthMax": 1095
+  },
+  "ATHENA": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      865,
+      819
+    ],
+    "widthMax": 1095
+  },
+  "AZUR": {
+    "heightMin": [
+      1928,
+      1905
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  },
+  "BELLEVILLE": {
+    "heightMin": [
+      1908,
+      1885
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      845,
+      799
+    ],
+    "widthMax": 1295
+  },
+  "CATAWA": {
+    "heightMin": [
+      1938,
+      1915
+    ],
+    "heightMax": 2298,
+    "widthMin": [
+      925,
+      879
+    ],
+    "widthMax": 1095
+  },
+  "CHRYSTAL": {
+    "heightMin": [
+      2018,
+      1995
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  },
+  "DEDALE": {
+    "heightMin": [
+      1828,
+      1805
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      795,
+      749
+    ],
+    "widthMax": 1295
+  },
+  "DUNE": {
+    "heightMin": [
+      1748,
+      1725
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      895,
+      849
+    ],
+    "widthMax": 1295
+  },
+  "ECUME": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  },
+  "EDGAR": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2298,
+    "widthMin": [
+      905,
+      859
+    ],
+    "widthMax": 1095
+  },
+  "ERIE": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2298,
+    "widthMin": [
+      895,
+      849
+    ],
+    "widthMax": 1095
+  },
+  "ESCALE": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      895,
+      849
+    ],
+    "widthMax": 1295
+  },
+  "FLAVIE": {
+    "heightMin": [
+      1768,
+      1745
+    ],
+    "heightMax": 2298,
+    "widthMin": [
+      805,
+      759
+    ],
+    "widthMax": 1095
+  },
+  "GAIA": {
+    "heightMin": [
+      1908,
+      1885
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      895,
+      849
+    ],
+    "widthMax": 1195
+  },
+  "GALET": {
+    "heightMin": [
+      1798,
+      1775
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  },
+  "HARRICANA": {
+    "heightMin": [
+      1968,
+      1945
+    ],
+    "heightMax": 2298,
+    "widthMin": [
+      905,
+      859
+    ],
+    "widthMax": 1095
+  },
+  "HELIOPOLIS": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      865,
+      819
+    ],
+    "widthMax": 1295
+  },
+  "HERMIONE": {
+    "heightMin": [
+      1748,
+      1725
+    ],
+    "heightMax": 2298,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1095
+  },
+  "ISAAC": {
+    "heightMin": [
+      1748,
+      1725
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      765,
+      719
+    ],
+    "widthMax": 1095
+  },
+  "JACKSON": {
+    "heightMin": [
+      1768,
+      1745
+    ],
+    "heightMax": 2298,
+    "widthMin": [
+      805,
+      759
+    ],
+    "widthMax": 1095
+  },
+  "KAYAPO": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      865,
+      819
+    ],
+    "widthMax": 1095
+  },
+  "LANGEAIS": {
+    "heightMin": [
+      1918,
+      1895
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      795,
+      749
+    ],
+    "widthMax": 1195
+  },
+  "LITUANE": {
+    "heightMin": [
+      1828,
+      1805
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      795,
+      749
+    ],
+    "widthMax": 1295
+  },
+  "LOTUS": {
+    "heightMin": [
+      1898,
+      1875
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      795,
+      749
+    ],
+    "widthMax": 1095
+  },
+  "MAQUIS": {
+    "heightMin": [
+      1958,
+      1935
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      752,
+      706
+    ],
+    "widthMax": 1095
+  },
+  "METEORE": {
+    "heightMin": [
+      1748,
+      1725
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      795,
+      749
+    ],
+    "widthMax": 1295
+  },
+  "METIS": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      865,
+      819
+    ],
+    "widthMax": 1095
+  },
+  "MONTREAL": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2298,
+    "widthMin": [
+      905,
+      859
+    ],
+    "widthMax": 1095
+  },
+  "NOE": {
+    "heightMin": [
+      1748,
+      1725
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      765,
+      719
+    ],
+    "widthMax": 1095
+  },
+  "ODYSEE": {
+    "heightMin": [
+      1878,
+      1855
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      865,
+      819
+    ],
+    "widthMax": 1295
+  },
+  "OLYMPIE": {
+    "heightMin": [
+      2198,
+      2175
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      895,
+      849
+    ],
+    "widthMax": 1295
+  },
+  "OPALE": {
+    "heightMin": [
+      2108,
+      1995
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  },
+  "ORIGAMI": {
+    "heightMin": [
+      1848,
+      1825
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  },
+  "OXYGENE": {
+    "heightMin": [
+      1848,
+      1825
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  },
+  "PANTHEON": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      865,
+      819
+    ],
+    "widthMax": 1095
+  },
+  "PHOSPHORE": {
+    "heightMin": [
+      1968,
+      1945
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  },
+  "PURE": {
+    "heightMin": [
+      1928,
+      1905
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  },
+  "RIVA": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      895,
+      849
+    ],
+    "widthMax": 1295
+  },
+  "SIVA": {
+    "heightMin": [
+      1958,
+      1935
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      815,
+      769
+    ],
+    "widthMax": 1295
+  },
+  "TOPAZE": {
+    "heightMin": [
+      1988,
+      1965
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1095
+  },
+  "VIRGULE": {
+    "heightMin": [
+      1938,
+      1915
+    ],
+    "heightMax": 2548,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  },
+  "WINDSOR": {
+    "heightMin": [
+      1948,
+      1925
+    ],
+    "heightMax": 2298,
+    "widthMin": [
+      905,
+      859
+    ],
+    "widthMax": 1095
+  },
+  "ZEN": {
+    "heightMin": [
+      1748,
+      1725
+    ],
+    "heightMax": 2398,
+    "widthMin": [
+      745,
+      699
+    ],
+    "widthMax": 1295
+  }
+}

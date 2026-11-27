@@ -1,0 +1,893 @@
+{
+  "rfp": {
+    "label": "RFP Art Design",
+    "source": "analyse/222.txt",
+    "fields": [
+      {
+        "key": "profileColor",
+        "label": "Coloris RFP INT / EXT",
+        "options": [
+          "Blanc",
+          "Laqué face EXT RAL à préciser",
+          "Chêne MAT EXT / Blanc INT",
+          "Chêne MAT 2 faces",
+          "Gris anthracite EXT / Blanc INT",
+          "Gris anthracite 2 faces",
+          "Noir sablé EXT / Blanc INT",
+          "Noir sablé 2 faces",
+          "Gris argent EXT / Blanc INT",
+          "Gris argent 2 faces",
+          "Gris basalte EXT / Blanc INT",
+          "Gris basalte 2 faces",
+          "Gris quartz EXT / Blanc INT",
+          "Gris quartz 2 faces"
+        ]
+      },
+      {
+        "key": "lacquerRAL",
+        "label": "RAL laquage extérieur",
+        "when": {
+          "profileColor": [
+            "Laqué face EXT RAL à préciser"
+          ]
+        }
+      },
+      {
+        "key": "interiorFinish",
+        "label": "Finition intérieure",
+        "options": [
+          "Contemporaine INT",
+          "Contemporaine INT + Insert DECO",
+          "Traditionnelle INT"
+        ]
+      },
+      {
+        "key": "decoInsert",
+        "label": "Coloris de l’insert DECO",
+        "options": [
+          "Blanc",
+          "Bleu Caraïbe",
+          "Brossé",
+          "Bronze",
+          "Chêne Naturel",
+          "Cuir Noir",
+          "Cuivre",
+          "Diane Beige",
+          "Diane Blanc",
+          "Épicéa",
+          "Gris Bistre",
+          "Gris Boisé",
+          "Gris Reptile",
+          "Gris Tressé",
+          "Inox",
+          "Miroir",
+          "Noir Sablé",
+          "Orange",
+          "Rose Fuchsia",
+          "Vert Anis"
+        ],
+        "when": {
+          "interiorFinish": [
+            "Contemporaine INT + Insert DECO"
+          ]
+        }
+      },
+      {
+        "key": "exteriorFinish",
+        "label": "Finition extérieure",
+        "options": [
+          "Exclusivité A&F EXT",
+          "Battement en H EXT"
+        ]
+      },
+      {
+        "key": "profileFrame",
+        "label": "Profil de dormant",
+        "options": [
+          "RF D7",
+          "RF D70",
+          "RF DR40"
+        ]
+      },
+      {
+        "key": "profileDepth",
+        "label": "Dormant RF D70 / doublage",
+        "options": [
+          "RF D70 - doublage 60",
+          "RF D70 utile 95 - doublage 100",
+          "RF D70 utile 115 - doublage 120",
+          "RF D70 utile 135 - doublage 140",
+          "RF D70 utile 155 - doublage 160",
+          "RF D70 utile 175 - doublage 180"
+        ],
+        "when": {
+          "profileFrame": [
+            "RF D70"
+          ]
+        }
+      }
+    ],
+    "scope": "Fenêtre rectangulaire deux vantaux, dormant neuf, pose A en applique avec doublage ; sans volet roulant, store, persiennes, petits bois, soubassement, serrure, imposte ou allège fixe.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "kind": "window",
+    "supplier": "A&F / FPEE"
+  },
+  "alu-emotion": {
+    "label": "ALU Émotion 2 / Sensation 2",
+    "source": "analyse/167.txt",
+    "fields": [
+      {
+        "key": "profileFinish",
+        "label": "Finition Émotion 2",
+        "options": [
+          "Moulurée",
+          "Contemporain"
+        ]
+      },
+      {
+        "key": "profileDepth",
+        "label": "Épaisseur du dormant (mm)",
+        "options": [
+          "80",
+          "95",
+          "115",
+          "135",
+          "155"
+        ]
+      },
+      {
+        "key": "colorInside",
+        "label": "Coloris intérieur / RAL selon devis"
+      },
+      {
+        "key": "colorOutside",
+        "label": "Coloris extérieur / RAL selon devis"
+      }
+    ],
+    "scope": "Fenêtre rectangulaire deux vantaux, dormant neuf, pose A en applique avec doublage ; sans volet roulant, store, persiennes, petits bois, soubassement, serrure, imposte ou allège fixe.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "kind": "window",
+    "supplier": "A&F / FPEE"
+  },
+  "alu-authentique": {
+    "label": "ALU Authentique / Tradition",
+    "source": "analyse/081.txt",
+    "fields": [
+      {
+        "key": "profileDepth",
+        "label": "Épaisseur du dormant (mm)",
+        "options": [
+          "70",
+          "95",
+          "115",
+          "135",
+          "155"
+        ]
+      },
+      {
+        "key": "colorMode",
+        "label": "Mode de couleur",
+        "options": [
+          "Monocouleur",
+          "Bicolore INT blanc RAL 9210"
+        ]
+      },
+      {
+        "key": "colorOutside",
+        "label": "Coloris extérieur / RAL et finition selon devis"
+      }
+    ],
+    "scope": "Fenêtre rectangulaire deux vantaux, dormant neuf, pose A en applique avec doublage ; sans volet roulant, store, persiennes, petits bois, soubassement, serrure, imposte ou allège fixe.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "kind": "window",
+    "supplier": "A&F / FPEE"
+  },
+  "mixte": {
+    "label": "Mixte bois / aluminium",
+    "source": "analyse/207.txt",
+    "fields": [
+      {
+        "key": "woodSpecies",
+        "label": "Essence de bois",
+        "options": [
+          "Chêne",
+          "Châtaignier",
+          "Épicéa"
+        ]
+      },
+      {
+        "key": "woodFinish",
+        "label": "Finition du bois",
+        "options": [
+          "Chêne naturel",
+          "Châtaignier naturel",
+          "Épicéa naturel",
+          "Châtaignier teinté merisier antique",
+          "Châtaignier teinté merisier blond",
+          "Prépeint non verni",
+          "Chêne lasuré"
+        ]
+      },
+      {
+        "key": "woodRAL",
+        "label": "Coloris de lasure / RAL selon devis",
+        "when": {
+          "woodFinish": [
+            "Chêne lasuré"
+          ]
+        }
+      },
+      {
+        "key": "profileRange",
+        "label": "Gamme",
+        "options": [
+          "MORGANE",
+          "SOIZIC",
+          "NOLWEN"
+        ]
+      },
+      {
+        "key": "colorOutside",
+        "label": "Coloris aluminium extérieur selon devis"
+      },
+      {
+        "key": "centeredHandle",
+        "label": "Poignée centrée",
+        "options": [
+          "Avec poignée centrée",
+          "Sans poignée centrée"
+        ]
+      },
+      {
+        "key": "coverTrim",
+        "label": "Type de couvre-joint",
+        "options": [
+          "À clipper 16 mm",
+          "À pointer 9 mm"
+        ]
+      },
+      {
+        "key": "coverWidth",
+        "label": "Largeur du couvre-joint (mm)",
+        "options": [
+          "48",
+          "68",
+          "88"
+        ]
+      }
+    ],
+    "scope": "Fenêtre rectangulaire deux vantaux, dormant neuf, pose A en applique avec doublage ; sans volet roulant, store, persiennes, petits bois, soubassement, serrure, imposte ou allège fixe.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "kind": "window",
+    "supplier": "A&F / FPEE"
+  },
+  "entry-fpee": {
+    "label": "Porte d’entrée FPEE",
+    "source": "analyse/084.txt",
+    "kind": "entry",
+    "scope": "Porte d’entrée rectangulaire selon devis, dimensions de fabrication validées avec le fabricant ; sans imposte ou ensemble composé.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "fields": [
+      {
+        "key": "doorMaterial",
+        "label": "Matériau",
+        "options": [
+          "ALUMINIUM",
+          "PVC",
+          "RFP",
+          "BOIS"
+        ]
+      },
+      {
+        "key": "modelRef",
+        "label": "Nom et référence du modèle selon devis"
+      },
+      {
+        "key": "colorInside",
+        "label": "Coloris intérieur selon devis"
+      },
+      {
+        "key": "colorOutside",
+        "label": "Coloris extérieur selon devis"
+      },
+      {
+        "key": "poseMode",
+        "label": "Type de pose",
+        "options": [
+          "Neuf",
+          "Rénovation",
+          "Dépose totale"
+        ]
+      },
+      {
+        "key": "openingDirection",
+        "label": "Sens d’ouverture et vue de référence selon devis"
+      },
+      {
+        "key": "lockRef",
+        "label": "Serrure et cylindre selon devis"
+      },
+      {
+        "key": "handleRef",
+        "label": "Poignée / béquille selon devis"
+      },
+      {
+        "key": "factoryOptions",
+        "label": "Autres options usine : reprendre le devis ou Sans",
+        "multiline": true
+      }
+    ],
+    "supplier": "FPEE / A&F"
+  },
+  "entry-belm": {
+    "label": "Porte d’entrée BEL’M ALU 80",
+    "source": "analyse/057.txt",
+    "kind": "entry",
+    "scope": "Porte d’entrée aluminium conception 80 rectangulaire selon devis ; cotes dos de dormant, ailes non comprises.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "fields": [
+      {
+        "key": "deliveryWeek",
+        "label": "Semaine de livraison souhaitée (année / semaine)"
+      },
+      {
+        "key": "modelRef",
+        "label": "Nom et référence du modèle selon devis"
+      },
+      {
+        "key": "colorInside",
+        "label": "Coloris intérieur selon devis"
+      },
+      {
+        "key": "colorOutside",
+        "label": "Coloris extérieur selon devis"
+      },
+      {
+        "key": "poseMode",
+        "label": "Type de pose",
+        "options": [
+          "Neuf",
+          "Rénovation",
+          "Dépose totale"
+        ]
+      },
+      {
+        "key": "openingDirection",
+        "label": "Sens d’ouverture et vue de référence selon devis"
+      },
+      {
+        "key": "lockRef",
+        "label": "Serrure et cylindre selon devis"
+      },
+      {
+        "key": "handleRef",
+        "label": "Poignée / béquille selon devis"
+      },
+      {
+        "key": "factoryOptions",
+        "label": "Autres options usine : reprendre le devis ou Sans",
+        "multiline": true
+      }
+    ],
+    "supplier": "BEL’M"
+  },
+  "shutter-fpee": {
+    "label": "Volets FPEE battants / coulissants",
+    "source": "analyse/073.txt",
+    "kind": "shutter",
+    "scope": "Volets rectangulaires selon devis. Cotes tableau, sans déduction automatique des jeux de fabrication.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "fields": [
+      {
+        "key": "shutterType",
+        "label": "Type",
+        "options": [
+          "Battants",
+          "Coulissants"
+        ]
+      },
+      {
+        "key": "shutterMaterial",
+        "label": "Matériau",
+        "options": [
+          "PVC",
+          "ALU"
+        ]
+      },
+      {
+        "key": "modelRef",
+        "label": "Modèle et gamme selon devis"
+      },
+      {
+        "key": "poseMode",
+        "label": "Type de pose",
+        "options": [
+          "Gonds existants conservés",
+          "Nouveaux gonds à l’emplacement des anciens",
+          "Nouveaux gonds à nouvel emplacement",
+          "Précadre aluminium"
+        ]
+      },
+      {
+        "key": "layoutRef",
+        "label": "Répartition des vantaux / code et vue de référence"
+      },
+      {
+        "key": "leafCount",
+        "label": "Nombre de vantaux par ouverture"
+      },
+      {
+        "key": "colorOutside",
+        "label": "Coloris des vantaux selon devis"
+      },
+      {
+        "key": "accessoryColor",
+        "label": "Coloris des accessoires selon devis"
+      },
+      {
+        "key": "hingeDetails",
+        "label": "Diamètre et positions des gonds selon relevé",
+        "multiline": true
+      },
+      {
+        "key": "accessoryRef",
+        "label": "Ferrage, espagnolette et accessoires selon devis",
+        "multiline": true
+      },
+      {
+        "key": "factoryOptions",
+        "label": "Autres options usine : reprendre le devis ou Sans",
+        "multiline": true
+      }
+    ],
+    "supplier": "FPEE"
+  },
+  "shutter-ehret": {
+    "label": "Volets battants EHRET",
+    "source": "analyse/204.txt",
+    "kind": "shutter",
+    "scope": "Volets battants aluminium rectangulaires, dimensions tableau : transmettre la plus petite des deux hauteurs et des trois largeurs relevées. Les jeux sont déduits par le fabricant.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "fields": [
+      {
+        "key": "modelRef",
+        "label": "Modèle et gamme selon devis"
+      },
+      {
+        "key": "poseMode",
+        "label": "Type de pose",
+        "options": [
+          "Gonds existants conservés",
+          "Nouveaux gonds à l’emplacement des anciens",
+          "Nouveaux gonds à nouvel emplacement",
+          "Précadre aluminium"
+        ]
+      },
+      {
+        "key": "layoutRef",
+        "label": "Répartition des vantaux / code et vue de référence"
+      },
+      {
+        "key": "leafCount",
+        "label": "Nombre de vantaux par ouverture"
+      },
+      {
+        "key": "colorOutside",
+        "label": "Coloris des vantaux selon devis"
+      },
+      {
+        "key": "accessoryColor",
+        "label": "Coloris des accessoires selon devis"
+      },
+      {
+        "key": "hingeDetails",
+        "label": "Diamètre et positions des gonds selon relevé",
+        "multiline": true
+      },
+      {
+        "key": "accessoryRef",
+        "label": "Ferrage, espagnolette et accessoires selon devis",
+        "multiline": true
+      },
+      {
+        "key": "surfaceFinish",
+        "label": "Finition",
+        "options": [
+          "SMF structuré mat fin",
+          "Satiné brillant",
+          "Décor bois"
+        ]
+      },
+      {
+        "key": "palette",
+        "label": "Nuancier",
+        "options": [
+          "RAL",
+          "NCS",
+          "VSR",
+          "Divers"
+        ]
+      },
+      {
+        "key": "oceanLine",
+        "label": "Ocean line plus",
+        "options": [
+          "Oui",
+          "Non"
+        ]
+      },
+      {
+        "key": "premount",
+        "label": "Prémontage et paquet d’accessoires selon devis"
+      },
+      {
+        "key": "factoryOptions",
+        "label": "Autres options usine : reprendre le devis ou Sans",
+        "multiline": true
+      }
+    ],
+    "supplier": "EHRET"
+  },
+  "rolling-flo": {
+    "label": "FLO Aquarius rénovation",
+    "source": "analyse/069.txt",
+    "kind": "rolling",
+    "scope": "Volet roulant complet rectangulaire Aquarius ; références de hauteur et largeur choisies séparément. Sans élément isolé ou option Extensia.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "fields": [
+      {
+        "key": "boxShape",
+        "label": "Forme et référence du coffre selon devis"
+      },
+      {
+        "key": "heightBasis",
+        "label": "Référentiel de hauteur",
+        "options": [
+          "Exécution coffre compris",
+          "Tableau"
+        ]
+      },
+      {
+        "key": "widthBasis",
+        "label": "Référentiel de largeur",
+        "options": [
+          "Exécution",
+          "Tableau"
+        ]
+      },
+      {
+        "key": "poseMode",
+        "label": "Type de pose et enroulement selon schéma usine"
+      },
+      {
+        "key": "operation",
+        "label": "Manœuvre",
+        "options": [
+          "Manuelle",
+          "Motorisée"
+        ]
+      },
+      {
+        "key": "manualMechanism",
+        "label": "Manœuvre manuelle",
+        "options": [
+          "Sangle",
+          "Treuil / tringle oscillante",
+          "Tirage direct"
+        ],
+        "when": {
+          "operation": [
+            "Manuelle"
+          ]
+        }
+      },
+      {
+        "key": "motorRef",
+        "label": "Moteur, commande et protocole selon devis",
+        "when": {
+          "operation": [
+            "Motorisée"
+          ]
+        }
+      },
+      {
+        "key": "operationSide",
+        "label": "Côté de manœuvre - vue intérieure",
+        "options": [
+          "Gauche",
+          "Droite"
+        ]
+      },
+      {
+        "key": "bladeRef",
+        "label": "Type de lames et référence selon devis"
+      },
+      {
+        "key": "bladeColor",
+        "label": "Coloris du tablier"
+      },
+      {
+        "key": "boxColor",
+        "label": "Coloris du coffre"
+      },
+      {
+        "key": "guideColor",
+        "label": "Coloris des coulisses"
+      },
+      {
+        "key": "finalBladeColor",
+        "label": "Coloris de la lame finale"
+      },
+      {
+        "key": "guidesRef",
+        "label": "Coulisses, perçages et arrêts selon devis",
+        "multiline": true
+      },
+      {
+        "key": "factoryOptions",
+        "label": "Autres options usine : reprendre le devis ou Sans",
+        "multiline": true
+      }
+    ],
+    "supplier": "FLO"
+  },
+  "rolling-flip": {
+    "label": "FLIP Renolux / Astrolux",
+    "source": "analyse/217.txt",
+    "kind": "rolling",
+    "scope": "Volet roulant rénovation rectangulaire complet ; hauteur sous coffre ou coffre compris, largeur tableau ou exécution.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "fields": [
+      {
+        "key": "modelRef",
+        "label": "Produit",
+        "options": [
+          "RENOLUX",
+          "ASTROLUX"
+        ]
+      },
+      {
+        "key": "boxShape",
+        "label": "Forme et référence du coffre selon devis"
+      },
+      {
+        "key": "heightBasis",
+        "label": "Référentiel de hauteur",
+        "options": [
+          "Sous coffre",
+          "Coffre compris"
+        ]
+      },
+      {
+        "key": "widthBasis",
+        "label": "Référentiel de largeur",
+        "options": [
+          "Exécution",
+          "Tableau"
+        ]
+      },
+      {
+        "key": "poseMode",
+        "label": "Type de pose et enroulement selon schéma usine",
+        "options": [
+          "Applique",
+          "Sous linteau - enroulement EXT",
+          "Sous linteau - enroulement INT"
+        ]
+      },
+      {
+        "key": "operation",
+        "label": "Manœuvre",
+        "options": [
+          "Manuelle",
+          "Motorisée"
+        ]
+      },
+      {
+        "key": "manualMechanism",
+        "label": "Manœuvre manuelle",
+        "options": [
+          "Sangle",
+          "Treuil / tringle oscillante",
+          "Tirage direct"
+        ],
+        "when": {
+          "operation": [
+            "Manuelle"
+          ]
+        }
+      },
+      {
+        "key": "motorRef",
+        "label": "Moteur, commande et protocole selon devis",
+        "when": {
+          "operation": [
+            "Motorisée"
+          ]
+        }
+      },
+      {
+        "key": "operationSide",
+        "label": "Côté de manœuvre - vue intérieure",
+        "options": [
+          "Gauche",
+          "Droite"
+        ]
+      },
+      {
+        "key": "bladeRef",
+        "label": "Type de lames et référence selon devis"
+      },
+      {
+        "key": "bladeColor",
+        "label": "Coloris du tablier"
+      },
+      {
+        "key": "boxColor",
+        "label": "Coloris du coffre"
+      },
+      {
+        "key": "guideColor",
+        "label": "Coloris des coulisses"
+      },
+      {
+        "key": "finalBladeColor",
+        "label": "Coloris de la lame finale"
+      },
+      {
+        "key": "guidesRef",
+        "label": "Coulisses, perçages et arrêts selon devis",
+        "multiline": true
+      },
+      {
+        "key": "factoryOptions",
+        "label": "Autres options usine : reprendre le devis ou Sans",
+        "multiline": true
+      }
+    ],
+    "supplier": "FLIP"
+  },
+  "garage-gypass": {
+    "label": "GYPASS Activa sectionnelle",
+    "source": "analyse/206.txt",
+    "kind": "garage",
+    "scope": "Porte de garage sectionnelle plafond ressorts avant, rectangulaire. Hauteur et largeur sont les cotes de commande souhaitées validées avec l’usine.",
+    "status": "Premier parcours à recetter avec le fabricant",
+    "fields": [
+      {
+        "key": "modelRef",
+        "label": "Modèle et code selon devis"
+      },
+      {
+        "key": "poseMode",
+        "label": "Type de pose",
+        "options": [
+          "Sectionnelle plafond - ressorts avant"
+        ]
+      },
+      {
+        "key": "lintelType",
+        "label": "Retombée de linteau",
+        "options": [
+          "LST - standard",
+          "LHM - moyenne",
+          "LHR - réduite"
+        ]
+      },
+      {
+        "key": "lintelHeight",
+        "label": "Retombée de linteau mesurée (mm)"
+      },
+      {
+        "key": "sideLeft",
+        "label": "Écoinçon gauche (mm)"
+      },
+      {
+        "key": "sideRight",
+        "label": "Écoinçon droit (mm)"
+      },
+      {
+        "key": "ceilingDepth",
+        "label": "Profondeur disponible au plafond (mm)"
+      },
+      {
+        "key": "colorOutside",
+        "label": "Teinte extérieure / RAL selon devis"
+      },
+      {
+        "key": "garageFinish",
+        "label": "Finition",
+        "options": [
+          "CLASSIC",
+          "SUBLIME +"
+        ]
+      },
+      {
+        "key": "operation",
+        "label": "Manœuvre",
+        "options": [
+          "Manuelle",
+          "Motorisée"
+        ]
+      },
+      {
+        "key": "manualMechanism",
+        "label": "Fermeture manuelle et sécurité selon devis",
+        "when": {
+          "operation": [
+            "Manuelle"
+          ]
+        }
+      },
+      {
+        "key": "motorRef",
+        "label": "Moteur et commandes selon devis",
+        "when": {
+          "operation": [
+            "Motorisée"
+          ]
+        }
+      },
+      {
+        "key": "windowsOption",
+        "label": "Hublots",
+        "options": [
+          "Sans",
+          "Avec"
+        ]
+      },
+      {
+        "key": "windowQuantity",
+        "label": "Nombre de hublots",
+        "when": {
+          "windowsOption": [
+            "Avec"
+          ]
+        }
+      },
+      {
+        "key": "windowPosition",
+        "label": "Motifs, vitrage et positions des hublots selon devis",
+        "when": {
+          "windowsOption": [
+            "Avec"
+          ]
+        },
+        "multiline": true
+      },
+      {
+        "key": "wicket",
+        "label": "Portillon",
+        "options": [
+          "Sans",
+          "Avec"
+        ]
+      },
+      {
+        "key": "wicketWidth",
+        "label": "Passage de portillon souhaité (mm, maxi 890)",
+        "when": {
+          "wicket": [
+            "Avec"
+          ]
+        }
+      },
+      {
+        "key": "wicketDetails",
+        "label": "Schéma, sens et équipements du portillon selon devis",
+        "when": {
+          "wicket": [
+            "Avec"
+          ]
+        },
+        "multiline": true
+      },
+      {
+        "key": "factoryOptions",
+        "label": "Autres options usine : reprendre le devis ou Sans",
+        "multiline": true
+      }
+    ],
+    "supplier": "GYPASS"
+  }
+}
